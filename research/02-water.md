@@ -1,18 +1,18 @@
 # Could it strain the water system?
 
-## Short answer
+## Summary
 
-Yes, if the planned 400 MW IT load uses evaporative heat rejection. Dry and evaporative cooling have very different water requirements, and the final cooling design has not been published.
+Yes, if the planned 400 MW IT load relies on evaporative cooling. Dry cooling and evaporative cooling use vastly different amounts of water, and the developer has yet to publish a final cooling design.
 
-## The local baseline
+## The local water baseline
 
-| Verified or advertised measure | Amount | What it does, and does not, mean |
+| Measure | Amount | Context |
 |---|---:|---|
-| City annual-average groundwater permit limit | 3.75 MGD | [Legal withdrawal limit](https://epd.georgia.gov/watershed-protection-branch-lists); not a promise of available customer capacity |
-| City monthly-average permit limit | 4.2 MGD | Allows a higher monthly average than the annual limit |
-| Advertised average city consumption | ~2.5 MGD | [Development Authority figure](https://www.selectsumter.com/sites-buildings); measurement date is unstated |
-| City withdrawal in 2020 | 2.22 MGD | [Historical USGS figure](https://www.usgs.gov/data/estimate-georgia-water-use-data-county-2020), not current 2026 demand |
-| Advertised water-plant capacity | 7 MGD | Treatment rating; not the same as permitted or sustainable withdrawal |
+| City annual-average groundwater permit limit | 3.75 MGD | [Legal withdrawal limit](https://epd.georgia.gov/watershed-protection-branch-lists); does not guarantee spare capacity for a new customer |
+| City monthly-average permit limit | 4.2 MGD | Allows a higher single-month average than the annual cap |
+| Advertised average city water use | ~2.5 MGD | [Development Authority figure](https://www.selectsumter.com/sites-buildings); year of measurement unstated |
+| City withdrawal in 2020 | 2.22 MGD | [Historical USGS figure](https://www.usgs.gov/data/estimate-georgia-water-use-data-county-2020), prior to current 2026 demand |
+| Advertised water-plant capacity | 7 MGD | Plant treatment rating, which differs from permitted or sustainable well yield |
 
 The advertised 2.5 MGD demand is about **1.25 MGD** below the annual permit limit. That arithmetic does not account for peak demand, leakage, fire flow, drought, existing commitments or well limitations.
 
@@ -41,7 +41,7 @@ The August 18 draft said nothing about water. The [city code addition signed Oct
 
 What it still lacks: a cap in gallons, any tie to the city's 3.75 MGD withdrawal permit, and a capacity certification from the water system. The 10% rule limits *replacement* water against *system capacity*, so its real effect depends on how large the system is. This ordinance applies to plans submitted on or after its effective date (Section 3); whether Liberty's plans fall under it is not yet known.
 
-## Scale scenario, not a project forecast
+## Reference scenario (example math, not a site forecast)
 
 The [Department of Energy publishes](https://www.energy.gov/cmei/femp/estimating-methods-determining-end-use-water-consumption) a full-load table of cooling-tower water use in gallons per day, indexed by chiller tonnage and by **cycles of concentration**: how many times water goes around the loop before it is discharged as blowdown. Fewer cycles means more blowdown and more makeup water. The table runs from 3 cycles to 8.
 
@@ -61,28 +61,28 @@ That table is indexed by tons, and a data center is described in megawatts, so g
 
 For the 25 MW row: 25 MW × 284 tons/MW = 7,108 tons. At 43.8 gal/ton/day, that is 311,000 gallons a day; at 54.8, it is 389,000. The annual column multiplies the daily figure by 365.
 
-These figures assume full load around the clock and that every watt of IT heat is rejected through the tower. The 400 MW row applies the published project IT load to the same DOE method; it is a cooling-tower scenario, not a water forecast. Weather, utilization, economizers, auxiliary heat, and hybrid or partly dry designs all change the result. A design that rejects part of its heat to air uses correspondingly less water.
+These numbers assume round-the-clock full load with all IT heat rejected through cooling towers. The 400 MW line applies the published IT load to that same DOE table to show scale, rather than predicting what Liberty will actually use. Weather, server utilization, economizers, and dry or hybrid cooling designs can lower water demand significantly.
 
 ## Other water risks
 
-- Drawdown affecting municipal or private wells
+- Well drawdown affecting city or private residential wells
 - Diesel, transformer-fluid, or chemical spills
-- Firefighting runoff
-- Cooling-water chemicals and blowdown
-- Construction erosion and concrete washout
-- Abandoned or improperly constructed wells creating contamination pathways
+- Runoff from firefighting operations
+- Cooling-water treatment chemicals and blowdown discharge
+- Construction runoff, erosion, and concrete washout
+- Old or poorly sealed wells acting as paths for contamination
 
-## Questions that resolve the issue
+## Questions to ask
 
-1. What is the final outdoor heat-rejection method?
-2. What are average-day, maximum-day, maximum-month, and annual demands at full buildout?
-3. Will the project use city water, a private well, reclaimed water, or a combination?
-4. Has the city certified capacity after peak demand, leakage, drought, fire flow, and existing commitments?
-5. Where will blowdown go, and what chemicals will it contain?
-6. What does independent pumping and drawdown analysis predict for nearby wells?
+1. What exact outdoor cooling equipment will the facility use?
+2. What are the expected average-day, peak-day, peak-month, and annual water totals at full buildout?
+3. Will the campus rely solely on city water, or also use reclaimed water or another source?
+4. Has Americus certified water capacity after accounting for summer peak use, leaks, drought, fire flow, and existing customers?
+5. Where will blowdown water be discharged, and what chemicals will it contain?
+6. What does an independent pumping and drawdown study predict for nearby wells?
 
-The cooling schematic, water balance, and city capacity certification are records held by the city and the Development Authority. See [how to obtain the records and reach the officials](11-open-government.md), and the [contact page](/contact/) for the same roster with each official's published e-mail address.
+The cooling design, water balance, and city capacity certification belong in city and Development Authority files. See our [records and officials guide](11-open-government.md) or the [contact page](/contact/) for how to request them.
 
-## Important historical context
+## Historical groundwater context
 
-An [older USGS study](https://pubs.usgs.gov/of/1996/ofr96-483/pdf/ofr96-483.pdf) identified a small Providence-aquifer cone of depression around Americus. The same study also concluded that groundwater resources in its broader study area were not significantly impaired by 1990 use. That decades-old evidence supports obtaining a current study; it does not prove present harm or present safety.
+An [older USGS report](https://pubs.usgs.gov/of/1996/ofr96-483/pdf/ofr96-483.pdf) documented a small Providence-aquifer cone of depression around Americus, while finding that groundwater across the wider study area was not heavily impaired at 1990 pumping levels. Since that data is more than thirty years old, it points to the need for an up-to-date hydrogeologic study before adding a major water user.

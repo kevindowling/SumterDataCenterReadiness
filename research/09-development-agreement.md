@@ -1,10 +1,10 @@
 # What does the signed agreement commit?
 
-## Short answer
+## Summary
 
-There is a signed contract. On **July 1, 2026** the **Americus-Sumter Payroll Development Authority** and **Liberty GA USA LLC** executed an Economic Development Agreement covering a four-phase data center campus on about **102 acres on Swett Avenue**, tax parcel **64-17**. The full scanned document is mirrored here: [Economic Development Agreement, PDA and Liberty GA USA LLC](/research/pda-liberty-development-agreement.pdf) (11 pages, PDF).
+We have a signed contract. On **July 1, 2026**, the **Americus-Sumter Payroll Development Authority** and **Liberty GA USA LLC** signed an Economic Development Agreement for a four-phase data center campus on roughly **102 acres on Swett Avenue** (tax parcel **64-17**). You can read the full scan here: [Economic Development Agreement, PDA and Liberty GA USA LLC](/research/pda-liberty-development-agreement.pdf) (11 pages, PDF).
 
-The analysis below cites paragraph numbers so each statement can be checked against the document. The Field Desk has not compared this scan with the Authority's file copy, which is available by request under the [Open Records Act](11-open-government.md).
+The summary below cites paragraph numbers so you can check each point directly against the PDF. We have not yet compared this scan with the Authority's official file copy, which anyone can request under the [Open Records Act](11-open-government.md).
 
 ## What the agreement settles
 
@@ -105,27 +105,27 @@ The **Innovation Center** and "Americus Tech Campus" are defined at length in §
 
 **The term runs through closure.** §20 keeps the agreement in effect until the data center "is completely closed and ceases operation." Georgia law governs, and any litigation is to be filed in the Superior Court of Sumter County. §18, §19
 
-## Two things to read carefully
+## Two details worth checking closely
 
-**The signature block.** The notice addresses at §8 name **Tony Di Benedetto** for Liberty, at an e-mail address at boltdigitaltech.com, with Krevolin & Horst, LLC of Atlanta as counsel (Attn: Jacquelyn A. Caroe). The hand-printed name under the Liberty signature reads as **Paul Di Benedetto**. The scan does not settle who signed; the Authority's file copy would.
+**The signature block.** Notice addresses in §8 name **Tony Di Benedetto** for Liberty at a `boltdigitaltech.com` email address, with Krevolin & Horst, LLC in Atlanta as counsel (Attn: Jacquelyn A. Caroe). However, the hand-printed name under Liberty's signature looks like **Paul Di Benedetto**. The scan alone does not prove who signed; requesting the Authority's original file copy would clear that up.
 
-**The drafting.** The paragraph numbering runs 21, then 24, then 23, 24 again, then 25. There is no paragraph 22, and two paragraphs are numbered 24. §9(A) says "statues" for statutes and §1(A) says "service" where it means servers. None of this changes what the agreement requires, but a contract conveying public land for a dollar is worth proofreading, and the numbering should be corrected by amendment before anyone has to cite it in a dispute.
+**Drafting errors.** The section numbering jumps from 21 to 24, then 23, then 24 again, then 25 (skipping 22 and repeating 24). Section 9(A) says "statues" instead of statutes, and §1(A) says "service" where it means servers. None of those typos changes the contract's legal terms, though an agreement transferring public land for $1 deserves an amendment fixing the numbering before anyone has to cite it in court.
 
-## Records to obtain next
+## Records to request next
 
-The agreement names documents that exist and are not yet public. Each has an identifiable custodian:
+The agreement refers to several related documents that are not public yet, each held by a specific office:
 
-- The **executed** purchase and sale agreement, with its effective date and signatures, and the closing documents
-- The **assignment notice** required by ¶16 of that agreement, showing how the Ontario corporation's rights passed to Liberty GA USA LLC before the deed
-- The **Phase I environmental study** the Authority paid for under §4(B)
-- The **plat at Plat Book F, Page 316** as revised June 15, 2026, from the Clerk of Superior Court of Sumter County. The copy published here is the June 2 version
-- Any **corrective deed** for the Gwinnett recital, or counsel's position on whether one is needed
-- The **minutes and the vote** by which the Authority approved this agreement, and the notice for that meeting
-- Any **annual compliance report** filed under §6, once one is due
-- Any **tax abatement, bond, or PILOT agreement**. This document conveys land and sets conditions, but it is not by itself a tax agreement, and none is attached
+- The **signed** purchase and sale agreement, including its effective date, signatures, and closing packet
+- The **assignment notice** under ¶16 of that purchase agreement showing how the Ontario company's rights transferred to Liberty GA USA LLC before the deed was signed
+- The **Phase I environmental study** paid for by the Authority under §4(B)
+- The **June 15, 2026 revised plat** at Plat Book F, Page 316 from the Sumter County Clerk of Superior Court (the copy on this site is the June 2 version)
+- Any **corrective deed** addressing the Gwinnett County typo, or legal correspondence about whether one is needed
+- The **minutes and recorded vote** from the Authority meeting approving this contract, plus the meeting notice
+- Any **annual compliance report** filed under §6 once the first report comes due
+- Any **tax abatement, bond, or PILOT agreement** (this contract covers land and operating rules, and includes no tax agreement)
 
-See [how to obtain the records and reach the officials](11-open-government.md) for the request procedure and the three-business-day deadline.
+See our [records and officials guide](11-open-government.md) for a sample request letter and the three-business-day response rule.
 
-## Safe public statement
+## What the agreement actually locks in
 
-> The signed development agreement fixes the site, phasing, buildout floor, 30-year operating covenant and several operating conditions. Other planning material identifies a 400 MW IT load, but the agreement states no megawatt, gallon or decibel limit. Its water terms bind the parties to the PDA agreement; the city's October 2026 code addition requires closed-loop cooling for plans submitted after it takes effect, but sets no cap in gallons either. The agreement's only monetary remedy for default is the $469,000 value of the land, and its merger clause excludes promises made outside the contract.
+> The signed development agreement fixes the site, four-phase timeline, minimum building size, 30-year operating commitment, and basic operating rules. While other planning documents mention a 400 MW IT load, the contract states no megawatt, gallon, or decibel cap. The city's October 2026 code addition requires closed-loop cooling for plans filed after it takes effect, yet sets no limit in gallons either. Finally, the contract caps cash damages for default at the land's $469,000 value, and its merger clause excludes any verbal or outside promises.

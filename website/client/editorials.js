@@ -130,8 +130,8 @@ export function editorialListHtml(list, {actions = '', notice = ''} = {}) {
   const items = list.slice().sort(byDate);
   return `<header class="editorials-head">
       <p class="eyebrow"><span></span> EDITORIALS</p>
-      <h1>In our <em>own words.</em></h1>
-      <p class="lede">Letters, op-eds, statements and press releases by members of Sumter County Citizens for Transparency. The research notes report what the record shows; these pieces argue for what we think should happen next.</p>
+      <h1>Letters and op-eds</h1>
+      <p class="lede">Letters, op-eds, statements, and press releases from members of Sumter County Citizens for Transparency. While the research pages stick to public records and technical facts, these pieces share our views on what the county and city should do next.</p>
     </header>
     ${notice}
     ${actions}
@@ -154,6 +154,6 @@ export function editorialArticleHtml(editorial, {actions = ''} = {}) {
       <p class="editorial-byline">By ${escapeHtml(editorial.byline)}</p>
       ${actions}
       <div class="editorial-body">${editorialBody(editorial.body)}</div>
-      <p class="editorial-foot">The views in this piece are the writer's. Sources for the facts behind it are in the <a href="/doc/start/">research notes</a>.</p>
+      <p class="editorial-foot">Opinions here belong to the writer. Supporting public records and data are in the <a href="/doc/start/">research pages</a>.</p>
     </article>`;
 }

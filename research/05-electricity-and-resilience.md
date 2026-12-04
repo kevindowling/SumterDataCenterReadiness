@@ -1,8 +1,8 @@
 # How large could its grid impact be?
 
-## Short answer
+## Summary
 
-A large data center can equal or exceed the average electricity use of an entire county. Local reliability depends on available generation and transmission capacity, responsibility for upgrades, and whether the facility can ride through ordinary voltage disturbances without disconnecting abruptly.
+A single hyperscale data center can use as much electricity as an entire county, or far more. Keeping the local grid reliable comes down to having enough generation and transmission lines, making sure the developer pays for grid upgrades, and requiring the facility to stay online through normal voltage dips instead of tripping off all at once.
 
 ## County comparison, with a source warning
 
@@ -21,9 +21,9 @@ At the August 4, 2026 community meeting, a Georgia Power representative said the
 
 ## Documented grid events
 
-[NERC documented](https://www.ferc.gov/sites/default/files/2025-04/Presentation%20NERC%20Seeks%20to%20Address%20Reliability%20Impacts%20from%C2%A0Large%20Load%20Integration_1.pdf) simultaneous losses of approximately **1,500 MW** and **1,800 MW** of Northern Virginia data-center load following voltage disturbances. The initiating transmission faults were not necessarily caused by the data centers. The reliability problem was that many facilities reacted together, suddenly leaving generation greater than demand.
+[NERC has documented](https://www.ferc.gov/sites/default/files/2025-04/Presentation%20NERC%20Seeks%20to%20Address%20Reliability%20Impacts%20from%C2%A0Large%20Load%20Integration_1.pdf) sudden drops of roughly **1,500 MW** and **1,800 MW** of data center load in Northern Virginia after routine grid voltage dips. Even though transmission faults started the events, many data centers disconnected at the same moment, abruptly leaving power plants generating far more electricity than the grid was using.
 
-High consumption creates planning and cost challenges. Synchronized disconnection creates a separate operational risk.
+Heavy round-the-clock power use raises planning and cost questions, while synchronized shutoffs create a separate stability risk for the grid.
 
 ## Georgia context
 
@@ -41,23 +41,23 @@ Important limits:
 - [Georgia Power's cited residential tariff](https://www.georgiapower.com/residential/solutions/solar/rooftop-installations/faqs.html) limits systems to 10 kW AC and pays exports below retail rates.
 - Large distributed fleets require safe utility interconnection and voltage planning.
 
-## About the proposed community energy resilience program
+## What a community energy resilience program could look like
 
-The report's recommended community benefit is a developer-funded portfolio, not a flat universal grant: efficiency work first, household solar with roughly one day of critical-load battery backup (planning allowance about **$40,000–$55,000 per participating dwelling**, anchored to the [NREL 8 kW / 12.5 kWh benchmark](https://www.nrel.gov/docs/fy23osti/87303.pdf)), community solar and storage shares for renters and unsuitable roofs, neighborhood resilience hubs, and an emergency-services fund.
+Rather than asking for a flat cash handout, residents could push for a developer-funded energy resilience package: home weatherization and efficiency upgrades first, rooftop solar paired with roughly one day of critical-load battery backup (estimated around **$40,000–$55,000 per home**, based on the [NREL 8 kW / 12.5 kWh benchmark](https://www.nrel.gov/docs/fy23osti/87303.pdf)), shared community solar for renters and shaded roofs, neighborhood cooling/charging hubs, and emergency-services funding.
 
-Funding scales with the project instead of being a fixed demand: an illustrative **$500,000–$1,000,000 per approved MW** base endowment deposited phase by phase, an annual per-MWh operating contribution, and adders triggered by measured impacts (generator runtime beyond emergency limits, attributed power-quality events, residential curtailments). At 100 MW that implies a **$50–100 million** base plus ongoing contributions.
+Funding can scale with project size: for example, a **$500,000–$1,000,000 per approved MW** base fund paid in phase by phase, an annual per-MWh operating contribution, and extra penalties if generators exceed emergency hours or cause power-quality issues. On a 100 MW phase, that works out to a **$50–100 million** base fund plus annual payments.
 
-The program would also create local work in energy audits, weatherization, wiring, roofing, HVAC, solar and battery installation. Competitive procurement should include local-hire and apprenticeship requirements.
+That kind of program would also bring steady local work in energy audits, weatherization, electrical wiring, roofing, HVAC, and solar/battery installation, especially if contracts include local-hire and apprenticeship goals.
 
 
-## Conditions that matter even without a household grant
+## Grid protections that matter regardless
 
-- Firm utility service dates and capacity for every phase
-- Developer responsibility for attributable infrastructure and stranded costs
-- Minimum bills, deposits, and long-term financial security
-- Ride-through settings and controlled load ramps
-- Curtailment before firm residential load during declared emergencies
-- Published interconnection, stability, harmonics, and contingency studies
-- Annual demand, outage, transfer, and curtailment reporting
+- Confirmed utility service dates and megawatt capacity for each phase
+- Developer responsibility for dedicated lines, substations, and stranded grid costs
+- Minimum monthly bills, deposits, and financial guarantees
+- Voltage ride-through settings and gradual power ramp-up rules
+- Agreement to curtail data center load before cutting power to homes during grid emergencies
+- Public interconnection, stability, harmonics, and contingency studies
+- Annual public reports on actual power use, outages, and curtailments
 
-The will-serve letter, load schedule, and any development agreement are records held by the utility department, the county, and the Development Authority. See [how to obtain the records and reach the officials](11-open-government.md), and the [contact page](/contact/) for the same roster with each official's published e-mail address.
+The utility will-serve letter, load schedule, and any service agreements sit with the city utility department, the county, and the Development Authority. See our [records and officials guide](11-open-government.md) or the [contact page](/contact/) for where to send an Open Records request.

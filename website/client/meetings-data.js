@@ -70,7 +70,7 @@ export const BODIES = {
     venuePosted: false,
     address: 'Office: Rees Park Economic Development Center, 409 Elm Avenue, Americus, GA 31709',
     phone: '(229) 924-7007',
-    rhythm: 'No standing schedule is published. Individual dates appear on the authority\'s calendar, sometimes only days ahead.',
+    rhythm: 'No regular schedule is published. Dates are posted one at a time on the authority\'s calendar, sometimes only a few days ahead.',
     calendar: 'https://www.selectsumter.com/resources-incentives/calendar',
     agendas: 'https://www.selectsumter.com/resources-incentives/calendar',
   },
@@ -81,7 +81,7 @@ export const BODIES = {
     venuePosted: true,
     address: '409 Elm Avenue, Americus, GA 31709',
     phone: '(229) 924-7007',
-    rhythm: 'Regular meetings the second Monday of the month at 4:00 p.m. October 2026 moves to Tuesday the 13th, the second Monday being Columbus Day. 4:00 p.m. is inside working hours.',
+    rhythm: 'Regular meetings are on the second Monday of the month at 4:00 p.m. (October 2026 moves to Tuesday the 13th for Columbus Day). Note that 4:00 p.m. is during normal work hours.',
   },
   citizens: {
     name: 'Sumter County Citizens for Transparency',
@@ -104,8 +104,8 @@ export const COMMENT = {
     caution: 'Time may not be yielded to another speaker, and the five minutes may not be exceeded. With only five slots, arriving at 6:00 is arriving too late.',
   },
   unknown: {
-    label: 'Public comment not confirmed',
-    body: 'This body has not published public-comment rules for this meeting. The meeting is open to the public, but the right to address the body and the sign-up procedure are unconfirmed.',
+    label: 'Public comment rules unconfirmed',
+    body: 'This board has not posted public-comment rules for this meeting. The meeting is open to the public, though we could not confirm how to sign up to speak.',
   },
 };
 
@@ -150,7 +150,7 @@ const scheduled = (date) => ({
   speak: 'unknown',
   time: '16:00',
   status: 'confirmed',
-  sourceNote: 'Read off the Authority\'s "2026 Regular Meetings Schedule" as posted on the door of its building at 409 Elm Avenue: one sheet listing all twelve dates, every one of them in that building at 4:00 p.m.',
+  sourceNote: 'Copied from the Authority\'s "2026 Regular Meetings Schedule" posted on the door at 409 Elm Avenue, listing all twelve 4:00 p.m. dates.',
 });
 
 // A date the body has not yet posted on its own calendar but Select Sumter
@@ -192,7 +192,7 @@ export const MEETING_ROWS = [
       src: '/assets/images/event_flyer.jpg',
       alt: 'Flyer: Community Meeting About Data Centers, Tuesday August 4 2026 at 6:00 p.m., Lake Blackshear Regional Library. Everyone welcome. Bring your questions.',
     },
-    sourceNote: 'Taken from the organisers\' own flyer for the meeting.',
+    sourceNote: 'Taken from the organizers\' flyer for the meeting.',
     recap: {
       video: {id: 'qYPjHDAbO9k', length: '1 hr 14 min'},
       deck: {
@@ -207,7 +207,7 @@ export const MEETING_ROWS = [
       // is the record. This is here for people who cannot sit through 74
       // minutes of it.
       notes: {
-        source: 'Written from the captions on the recording above. Figures are as speakers gave them in the room. Nothing here has been independently verified.',
+        source: 'Summarized from the captions on the video above. Numbers below are what speakers said in the room and have not been independently verified.',
         parts: [
           {
             who: 'Katie Minich',
@@ -287,7 +287,7 @@ export const MEETING_ROWS = [
       'Findings from our open records request',
       'What residents can do next',
     ],
-    sourceNote: 'Taken from the organisers\' own flyer for the meeting.',
+    sourceNote: 'Taken from the organizers\' flyer for the meeting.',
     recap: {
       // Streamed to the organisers' own Facebook page rather than posted to
       // YouTube as the August meeting was. The share link they hand out,

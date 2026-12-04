@@ -1,14 +1,14 @@
 # What happens if it generates power on site?
 
-## Short answer
+## Summary
 
-Occasional emergency backup has different effects from regular generation. Engines or turbines running for months because grid service is delayed or inadequate would function as an on-site power plant, even if described as “temporary” or “mobile.”
+Using backup generators a few times a year during power outages is very different from running engines or turbines for months because utility power is delayed. Even if called "temporary" or "mobile," continuous on-site generation acts like a power plant next door.
 
 ## Three numbers officials need
 
-1. **Normal facility demand** - how much power the campus normally uses.
-2. **Installed generating capacity** - often larger because of redundancy.
-3. **Allowed operating hours** - the difference between rare backup and routine pollution.
+1. **Normal facility demand:** how much electricity the campus normally draws.
+2. **Installed generating capacity:** often higher than normal demand to cover backup redundancy.
+3. **Allowed operating hours:** what separates rare outage backup from regular air pollution.
 
 ## Diesel scale scenario
 
@@ -40,7 +40,7 @@ A representative [16.53 MW turbine](https://www.solarturbines.com/en_US/products
 
 ## Limits of the car comparison
 
-The [car comparison](https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle) describes annual CO₂ scale only. Cars spread emissions over many roads; a generator plant concentrates emissions at one property. Local health analysis requires unit-specific emission rates, stack heights, operating hours, weather, and dispersion modeling for NO₂, particulate matter, CO, VOCs, and hazardous pollutants.
+The [car comparison](https://www.epa.gov/greenvehicles/greenhouse-gas-emissions-typical-passenger-vehicle) only puts annual CO₂ output in perspective. Cars spread exhaust across thousands of miles of roads, whereas an on-site generator bank concentrates pollution in one neighborhood. Assessing local health impacts requires engine-specific emission rates, stack heights, operating hours, weather data, and air dispersion modeling for NO₂, particulate matter, CO, VOCs, and hazardous pollutants.
 
 ## Questions that close the loopholes
 
@@ -60,8 +60,8 @@ There are claims that BYOG will be prevented by the use of a "refusal of occupan
 - Require public hour-meter, fuel, and emissions records.
 - Do not allow occupancy before firm grid service without separate approval as a power plant.
 
-The equipment schedule and any air-permit application are records held by the county and Georgia EPD. See [how to obtain the records and reach the officials](11-open-government.md), and the [contact page](/contact/) for the same roster with each official's published e-mail address.
+The equipment list and any air-permit filing are held by the county and Georgia EPD. See our [records and officials guide](11-open-government.md) or the [contact page](/contact/) for where to send a request.
 
-## Relevant precedent
+## Example from another project
 
-An [official Irish filing](https://epawebapp.epa.ie/licences/lic_eDMS/090151b2808f5072.pdf) illustrates why residents should ask whether generation is truly for emergencies. It describes temporary gas engines followed by nine permanent dual-fuel engines, with seven serving normal load, selective catalytic reduction, and continuous emissions monitoring. This is an example from **South Dublin Routing 4 No. 2 Limited**, not evidence about the Sumter County proposal.
+An [Irish environmental filing](https://epawebapp.epa.ie/licences/lic_eDMS/090151b2808f5072.pdf) for a facility by **South Dublin Routing 4 No. 2 Limited** shows why residents should ask whether on-site generators are strictly for emergencies: that site started with temporary gas engines followed by nine permanent dual-fuel engines, seven of which ran normal facility load. That example comes from another country and does not mean Sumter County's proposal has the same plan.

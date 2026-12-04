@@ -199,7 +199,7 @@ for (const doc of [...documents, ...unlistedDocuments]) {
     url: docUrl(doc.id),
     noindex: isUnlisted(doc),
   }, isUnlisted(doc) ? [] : [articleLd(doc, {title, description, modified}), breadcrumbLd(doc)]).replace(
-    '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+    '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
     // The marker tells app.js this route is already on screen, so it renders
     // over the prerendered note instead of blanking it to a loading message.
     `<div id="app" data-prerendered="${doc.id}">${staticBody(doc, markdown(raw))}</div>`,
@@ -225,7 +225,7 @@ written.push(await emit(join('petition', 'index.html'), withHead(shell, {
   isPartOf: {'@type': 'WebSite', name: SITE_NAME, url: `${SITE_ORIGIN}/`},
   publisher,
 }]).replace(
-  '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+  '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
   `<div id="app" data-prerendered="petition"><main class="petition">
       <header class="petition-head">
         <p class="eyebrow"><span></span> ${escapeHtml(petition.eyebrow)}</p>
@@ -250,10 +250,10 @@ written.push(await emit(join('petition', 'index.html'), withHead(shell, {
 // email" should land on a page that answers it without waiting for a script.
 written.push(await emit(join('contact', 'index.html'), withHead(shell, {
   title: `Contact your officials - ${SITE_NAME}`,
-  description: 'Sumter County commissioners and Americus mayor and council by name, district and e-mail, plus how to write to them, how to speak at a meeting, and what records Georgia law entitles you to.',
+  description: 'Sumter County commissioners and Americus mayor and council by name, district, and email, plus how to speak at a meeting and request public records.',
   url: `${SITE_ORIGIN}/contact/`,
 }).replace(
-  '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+  '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
   `<div id="app" data-prerendered="contact"><main class="contact">${contactSections()}</main></div>`,
 )));
 
@@ -262,10 +262,10 @@ written.push(await emit(join('contact', 'index.html'), withHead(shell, {
 // in the HTML, not behind a script.
 written.push(await emit(join('privacy', 'index.html'), withHead(shell, {
   title: `Privacy - ${SITE_NAME}`,
-  description: 'What the Sumter Field Desk collects, who sees it, the services behind it, and how to have your data corrected or deleted.',
+  description: 'What this site collects, who sees it, the services that help run it, and how to have your information corrected or deleted.',
   url: `${SITE_ORIGIN}/privacy/`,
 }).replace(
-  '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+  '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
   `<div id="app" data-prerendered="privacy"><main class="contact privacy">${privacySections()}</main></div>`,
 )));
 
@@ -278,8 +278,8 @@ written.push(await emit(join('join', 'index.html'), withHead(shell, {
   description: 'Come to a meeting of Sumter County Citizens for Transparency, sign up to volunteer, read our minutes, and download our bylaws.',
   url: `${SITE_ORIGIN}/join/`,
 }).replace(
-  '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
-  `<div id="app" data-prerendered="join"><main class="contact join">${joinSections({form: `<p class="contact-blurb">The sign-up form needs JavaScript. You can also write to us at the address below.</p>`})}</main></div>`,
+  '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
+  `<div id="app" data-prerendered="join"><main class="contact join">${joinSections({form: `<p class="contact-blurb">The sign-up form needs JavaScript. You can also email us at the address below.</p>`})}</main></div>`,
 )));
 
 // The open-records log loads its entries from the API, so the HTML carries
@@ -315,7 +315,7 @@ written.push(await emit(join('editorials', 'index.html'), withHead(shell, {
   description: 'Letters, op-eds, statements and press releases by members of Sumter County Citizens for Transparency on the proposed Americus data center and local land-use decisions.',
   url: editorialsUrl,
 }).replace(
-  '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+  '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
   `<div id="app" data-prerendered="editorials"><main class="board editorials">${editorialListHtml(editorials)}</main></div>`,
 )));
 for (const editorial of editorials) {
@@ -339,7 +339,7 @@ for (const editorial of editorials) {
     author: {'@type': 'Person', name: editorial.byline.split(',')[0].trim()},
     publisher,
   }]).replace(
-    '<div id="app"><noscript>This research desk requires JavaScript.</noscript></div>',
+    '<div id="app"><noscript>This site requires JavaScript to run the interactive tools.</noscript></div>',
     `<div id="app" data-prerendered="editorial"><main class="board editorials">${editorialArticleHtml(editorial)}</main></div>`,
   )));
 }

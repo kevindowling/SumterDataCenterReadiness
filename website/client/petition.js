@@ -22,22 +22,22 @@ export const petitions = [
     // bodies are listed: a reader who thinks a second signature is owed
     // somewhere else is a reader who leaves the page unsure they finished.
     signingNote:
-      'One signature goes to both governments. Sign online or on paper, but not both.',
+      'One signature goes to both governments. Sign online or on paper, please do not sign twice.',
     // One sentence, used in link previews and the meta description.
     summary:
-      'A petition asking the Sumter County Board of Commissioners and the Mayor and City Council of Americus each to adopt the joint 18-month moratorium on the zoning, rezoning, permitting and construction of data centers, so both governments can write an ordinance before either has to answer an application.',
+      'A petition asking the Sumter County Board of Commissioners and the Mayor and City Council of Americus to pass an 18-month moratorium on data center zoning, rezoning, permitting, and construction so both governments can write rules before acting on an application.',
     // The ask, in the signer\'s voice. Rendered as the body of the petition:
     // this is the text a signature is attached to, so it is versioned in the
     // repo and any change to it is visible in the file history.
     body: [
-      'We, the undersigned residents of Americus and Sumter County, ask the Sumter County Board of Commissioners and the Mayor and City Council of the City of Americus each to adopt the joint resolution now in draft before them: an 18-month temporary moratorium on the zoning, rezoning, development, permitting and construction of data centers within their respective jurisdictions.',
-      'The joint resolution requires separate approval from both governments: the county for unincorporated Sumter County and the city for Americus. A data center permitted on either side of that boundary would use the same water, roads and power system. Each signature will be presented to both governments.',
-      'Neither the State of Georgia, Sumter County, nor the City of Americus has any ordinance governing where data centers may be sited or how they must operate. Neither code of ordinances defines the term at all. Until they do, any application that arrives has to be judged under a zoning code written for something else.',
-      'The draft resolution would pause data center zoning, permitting and construction for 18 months from the date of adoption. During that period, the planning and zoning staff, City Council, Board of Commissioners and outside experts would study the effects and draft ordinance amendments.',
-      'We ask our elected officials to complete that work before deciding an application.',
+      'We, the undersigned residents of Americus and Sumter County, ask the Sumter County Board of Commissioners and the Mayor and City Council of the City of Americus to each adopt the draft 18-month temporary moratorium on zoning, rezoning, development, permitting, and construction of data centers.',
+      'Both governments have to pass the resolution separately: the county for unincorporated Sumter County, and the city for Americus. A data center built on either side of the city line would draw from the same water supply, roads, and power grid, so every signature will be delivered to both boards.',
+      'Right now, neither the State of Georgia, Sumter County, nor the City of Americus has zoning rules defining data centers or setting limits on how they operate. Without dedicated ordinances in place, any application that comes in has to be reviewed under general industrial rules written for other businesses.',
+      'The draft resolution pauses data center zoning, permitting, and construction for 18 months from adoption. That gives planning staff, the City Council, the Board of Commissioners, and outside experts time to study local impacts and draft proper ordinances.',
+      'We ask our elected officials to finish that work before deciding on any project.',
     ],
     // Local shorthand for the "what am I signing?" line above the form.
-    ask: 'Pause data center zoning and permitting in the county and the city for 18 months, until both have an ordinance.',
+    ask: 'Pause data center zoning and permitting in both the county and the city for 18 months until ordinances are in place.',
     // The draft resolution itself, served from /research/.
     document: {
       href: '/research/moratorium-resolution.pdf',
@@ -55,7 +55,7 @@ export const petitions = [
     paperSheets: {
       href: '/research/petition-signatures-redacted.pdf',
       label: 'See the signed paper sheets',
-      note: 'PDF, 33 pages. Street addresses removed; names, signatures, town and ZIP are as signed.',
+      note: 'PDF, 33 pages. Street addresses are blacked out; names, signatures, town, and ZIP are shown as signed.',
     },
     // Where the paper copy can be signed in person. Signing on paper counts the
     // same as signing online; it is reported separately so the totals stay

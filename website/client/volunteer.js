@@ -10,11 +10,11 @@
 export const INTERESTS = {
   meetings: 'Attend city and county meetings',
   speak: 'Speak during public comment',
-  research: 'Read documents and research',
+  research: 'Read documents and help with research',
   records: 'File open-records requests',
-  outreach: 'Petition tables, flyers and door-knocking',
-  events: 'Help run our meetings and events',
-  online: 'Writing, social media or the website',
+  outreach: 'Staff petition tables, pass out flyers, or knock on doors',
+  events: 'Help organize community meetings and events',
+  online: 'Help with writing, social media, or the website',
 };
 
 export const LIMITS = {name: 80, email: 160, phone: 30, message: 1000};
@@ -39,6 +39,6 @@ export function validateVolunteer(input) {
   if (value.phone && (value.phone.length > LIMITS.phone || !/^[0-9()+.\- ext]+$/i.test(value.phone))) return {error: 'That phone number does not look right. Leave it blank if you prefer email.'};
   if (value.interests.some((key) => !Object.hasOwn(INTERESTS, key))) return {error: 'Unknown volunteer option.'};
   if (value.message && value.message.length > LIMITS.message) return {error: `Message must be at most ${LIMITS.message} characters.`};
-  if (!value.interests.length && !value.message) return {error: 'Tick at least one way you would like to help, or tell us in the message box.'};
+  if (!value.interests.length && !value.message) return {error: 'Check at least one way you would like to help, or leave a note in the message box.'};
   return {value};
 }

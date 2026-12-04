@@ -51,19 +51,19 @@
 - [ ] Tax, job, school, emergency-service, and net-fiscal analysis
 - [ ] Decommissioning plan and periodically updated financial assurance
 
-## Every condition needs six parts
+## Every enforceable condition needs six things
 
-1. A numerical or objectively testable limit
-2. A measurement method
-3. A reporting interval
-4. Public access to results
-5. A defined violation and cure period
-6. A meaningful enforcement consequence
+1. A clear number or testable limit
+2. A defined way to measure it
+3. A regular reporting schedule
+4. Public access to the test results
+5. A clear violation trigger and deadline to fix it
+6. A real penalty if it goes unfixed
 
-Promises such as “sustainable,” “closed loop,” “minimal impact,” or “industry standard” are not enforceable unless translated into those parts.
+Vague phrases like “sustainable,” “closed loop,” “minimal impact,” or “industry standard” are hard to enforce unless backed by those six details.
 
-## If the packet is still incomplete
+## If the paperwork is still incomplete
 
-> Table any final action that would create or vest development rights. Publish the complete full-buildout application, draft rules, utility commitments, and independent impact analysis, then schedule a noticed hearing after meaningful public review.
+> Put any final vote or zoning approval on hold. Release the full project application, proposed rules, utility commitments, and independent impact studies, and hold a public hearing after residents have had time to review them.
 
-The records behind every box above are obtainable in writing under the Georgia Open Records Act, which sets a three-business-day response deadline; the Open Meetings Act governs the notice, agenda, and minutes for the hearing itself. See [how to obtain the records and reach the officials](11-open-government.md), and the [public meeting calendar](/meetings/) for the next sessions where these questions can be put on the record.
+The documents behind every item above can be requested in writing under Georgia's Open Records Act (which sets a three-business-day response deadline), while Georgia's Open Meetings Act sets the rules for meeting notices, agendas, and minutes. See our [records and officials guide](11-open-government.md) and the [public meeting calendar](/meetings/) for upcoming meetings where residents can raise these questions.

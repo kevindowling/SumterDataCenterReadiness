@@ -124,7 +124,7 @@ Because § 50-18-71(f) allows the requester to specify format, correspondence ca
 
 ## Request template
 
-Adapted from Appendix 3 of the Attorney General's guide. The guide states that delivery should be by hand or by certified mail, return receipt requested; that for urgent requests hand delivery, or fax or e-mail followed by a confirming phone call, is most effective; and that mailed requests should be marked "Attention: Open Records Act office" or "Attention: Public records custodian" on the envelope.
+Adapted from Appendix 3 of the Attorney General's guide, which recommends hand delivery or certified mail with return receipt requested (or fax/email followed by a confirming phone call for urgent requests). Mailed envelopes should be marked "Attention: Open Records Act office" or "Attention: Public records custodian."
 
 > Dear [custodian]:
 >
@@ -138,7 +138,7 @@ Adapted from Appendix 3 of the Attorney General's guide. The guide states that d
 >
 > Sincerely,
 
-Sumter County publishes an [Open Records Request Form](https://www.sumtercountyga.us/DocumentCenter/View/1189/Open-Records-Request-Form) (rev. 11/06/2019) directing requests to the Board of Commissioners at 500 West Lamar Street, Suite 100 / P.O. Box 295, Americus, GA 31709, phone (229) 928-4500, fax (229) 928-4503. The form offers three options: to inspect and copy, to obtain copies, or to obtain information by e-mail. Using an agency form is not a statutory prerequisite; § 50-18-71 requires only that a written request reach a custodian, or the designated custodian where one has been designated.
+Sumter County publishes an [Open Records Request Form](https://www.sumtercountyga.us/DocumentCenter/View/1189/Open-Records-Request-Form) (rev. 11/06/2019) directing requests to the Board of Commissioners at 500 West Lamar Street, Suite 100 / P.O. Box 295, Americus, GA 31709, phone (229) 928-4500, fax (229) 928-4503. The form lets you choose to inspect and copy, ask for copies, or receive records by email. You do not legally have to use the county's form; under § 50-18-71, any written request sent to the records custodian counts.
 
 ## Contacting officials
 
@@ -146,7 +146,7 @@ Sumter County publishes an [Open Records Request Form](https://www.sumtercountyg
 
 500 West Lamar Street, Suite 100, Americus, GA 31709 · P.O. Box 295, Americus, GA 31709 · (229) 928-4500 · fax (229) 928-4503 · [sumtercountyga.us](https://www.sumtercountyga.us/) · office hours Monday–Friday, 8:00 a.m.–5:00 p.m.
 
-| District | Member | Published e-mail |
+| District | Member | Published email |
 |---|---|---|
 | 1 | Clay Jones | cjones@sumtercountyga.us |
 | 2 | Mark Waddell | mwaddell@sumtercountyga.us |
@@ -154,15 +154,15 @@ Sumter County publishes an [Open Records Request Form](https://www.sumtercountyg
 | 4 | David Baldwin, Chairman | dbaldwin@sumtercountyga.us |
 | 5 | Jessie Smith | jsmith@sumtercountyga.us |
 
-Addresses for Districts 2, 3 and 4 come from the county's own "Elected Officials & Contact Information" sheet, marked current as of May 2025; general inquiries are directed to Sumter County Administration.
+Addresses for Districts 2, 3, and 4 come from the county's "Elected Officials & Contact Information" sheet (marked current as of May 2025); general inquiries go to Sumter County Administration.
 
-Work session: second Tuesday monthly, 6:00 p.m. Regular board meeting: third Tuesday monthly, 6:00 p.m. Both at 500 West Lamar Street; the county states all meetings are open to the public and offers Zoom attendance. Source: [Board of Commissioners Members & Meetings](https://www.sumtercountyga.us/79/Board-of-Commissioners-Members-Meetings). Agendas: [County Agenda Center](https://www.sumtercountyga.us/agendacenter). Calendar: [county calendar](https://www.sumtercountyga.us/calendar.aspx). The dates this desk has confirmed off that calendar are on the [public meeting calendar](/meetings/).
+Work session: second Tuesday monthly, 6:00 p.m. Regular board meeting: third Tuesday monthly, 6:00 p.m. Both meet at 500 West Lamar Street; all meetings are open to the public, and the county offers Zoom attendance. Source: [Board of Commissioners Members & Meetings](https://www.sumtercountyga.us/79/Board-of-Commissioners-Members-Meetings). Agendas: [County Agenda Center](https://www.sumtercountyga.us/agendacenter). Calendar: [county calendar](https://www.sumtercountyga.us/calendar.aspx). Upcoming dates we have confirmed are listed on our [public meeting calendar](/meetings/).
 
 ### City of Americus
 
 City Hall, 101 West Lamar Street, Americus, GA 31709 · (229) 924-4411 · [americusga.gov](https://www.americusga.gov/) · office hours Monday–Friday, 8:00 a.m.–5:00 p.m.
 
-| Office | Holder | Published e-mail |
+| Office | Holder | Published email |
 |---|---|---|
 | Mayor | Travis M. Rush | trush@americusga.gov |
 | Council District 1 | Dr. Terence J. Clemons | tclemons@americusga.gov |
@@ -172,7 +172,7 @@ City Hall, 101 West Lamar Street, Americus, GA 31709 · (229) 924-4411 · [ameri
 | Council District 5 | Kelvin Pless | kpless@americusga.gov |
 | Council District 6 | Daryl R. Dowdell I | ddowdell@americusga.gov |
 
-Roster source: [Mayor & City Council](https://www.americusga.gov/government/mayor___city_council_.php); that page publishes no individual e-mail addresses or direct phone numbers. The addresses above come from the city's "Mayor & City Council Contacts" sheet, marked current as of May 2025, which also gives City Hall as (229) 924-3650 and directs general inquiries to the City of Americus Administration. The city clerk's office at City Hall remains the route for agendas, minutes, and records requests. Council meetings have been held at the Russell Thomas Jr. Public Safety Building, Lee Street; confirmed council dates are on the [public meeting calendar](/meetings/).
+Names come from the city's [Mayor & City Council](https://www.americusga.gov/government/mayor___city_council_.php) page (which lists no individual email addresses or direct phone lines), and email addresses come from the city's "Mayor & City Council Contacts" sheet (marked current as of May 2025, which also lists City Hall at (229) 924-3650). The city clerk's office at City Hall handles agendas, minutes, and public records requests. Council meetings are usually held at the Russell Thomas Jr. Public Safety Building on Lee Street; confirmed dates are on our [public meeting calendar](/meetings/).
 
 ### Speaking during public comment at a City Council meeting
 
@@ -237,7 +237,7 @@ No commission agendas or minutes later than September 2026 were posted on either
 
 ## Other local authorities
 
-As far as this desk knows, none of these is involved in the data center. They are listed for residents who want to follow them. Each was checked against its own pages on December 4, 2026.
+As far as we know, none of these boards is involved in the data center project, though we list them here for residents who want to follow their meetings. Each entry was checked against the authority's own pages on December 4, 2026.
 
 | Authority | Meets | Records posted |
 |---|---|---|
@@ -257,8 +257,8 @@ As far as this desk knows, none of these is involved in the data center. They ar
 | Source booklet | *Georgia's Sunshine Laws: A Citizen's Guide to Open Government*, Office of the Attorney General with the Georgia First Amendment Foundation and Georgia Press Association. The **sixth edition** is now mirrored on this site at [`/research/georgia-sunshine-laws-6th-edition.pdf`](/research/georgia-sunshine-laws-6th-edition.pdf). The statute citations on this page were originally taken from the fifth edition (January 2014), which reflects the HB 397 rewrite effective April 17, 2012; they have not yet been re-checked line by line against the sixth. |
 | Currency | The Attorney General's office [hosts a current edition](https://law.georgia.gov/key-issues/open-government); statutory text, fee caps, and deadlines cited here should be confirmed against current O.C.G.A. before being quoted to an agency. |
 | Custodian designations | Whether Sumter County, the City of Americus, and the Development Authority have each designated a records custodian under § 50-18-71(b)(2), and who, was not confirmed. |
-| Council contacts | Individual e-mail addresses now taken from the city's own contact sheet (current as of May 2025), not from the Mayor & City Council page, which still publishes none. Not independently tested by sending mail to them. |
-| Commissioner contacts | E-mail addresses for Districts 2, 3, and 4 now taken from the county's own contact sheet (current as of May 2025); they were not on the Board page. Not independently tested. |
+| Council contacts | Individual email addresses come from the city's May 2025 contact sheet (the Mayor & City Council web page still lists none). We have not tested sending mail to them. |
+| Commissioner contacts | Email addresses for Districts 2, 3, and 4 come from the county's May 2025 contact sheet (they were left off the Board web page). Not independently tested. |
 | Public comment rules | Taken from the city's published public comment notice. Whether the five-speaker cap and five-minute limit are also in the council's adopted rules of procedure was not confirmed. |
 | Legislative districts | The Georgia House and Senate districts covering Sumter County were not confirmed from an official source for 2026; use the General Assembly's Find My Legislator lookup. |
 | County request form | Revision date 11/06/2019; confirm it is current before relying on the stated procedure. |

@@ -1,12 +1,12 @@
 # Liberty Data Centers - what the public record shows
 
-**Compiled:** July 26, 2026. **Updated:** August 8, 2026, after the company's first public appearance in Americus. **Method:** primary sources only - domain registration records (RDAP), the company's website source code, the Internet Archive, DNS records, a third-party investor's published pages and a public-meeting recording. Unverified items are listed under "Not established" and "Blocked."
+**Compiled:** July 26, 2026. **Updated:** August 8, 2026, after the company's first public appearance in Americus. **Sources checked:** domain registration records (RDAP), the company's website source code, the Internet Archive, DNS records, a third-party investor's website, and the August 4 public meeting recording. Open items are listed under "Established, not established, and blocked" below.
 
-Tony and Paul Di Benedetto, of Toronto, answered for Liberty at an Americus public meeting on August 4, 2026. Tony Di Benedetto's firm is also the investor named in the records below. Liberty still publishes no officers or projects, and no corporate registration has been located.
+Tony and Paul Di Benedetto of Toronto spoke for Liberty at the August 4, 2026 community meeting in Americus, and Tony Di Benedetto's firm is the investor listed in the records below. Liberty still lists no officers or completed projects on its site, and no corporate registration has been located.
 
-## Three companies, one project
+## Three names, one project
 
-The available contracts name three different entities.
+Available contracts and public materials use three different entity names:
 
 | Entity | Where it appears | Form |
 |---|---|---|
@@ -248,7 +248,7 @@ All descriptions are the firm's own. Entries marked ● are data-center business
       </g>
     </svg>
   </div>
-  <figcaption>The 35-year figure in Liberty's meta tag has no stated referent. Launch Capital separately describes Tony Di Benedetto as active "since the early 1990's," which is the same span; the two are plotted together for comparison, not because a link between them is documented. Domain ages are from the registries. Same data as the table below.</figcaption>
+  <figcaption>The 35-year figure in Liberty's meta tag has no stated source. Launch Capital separately describes Tony Di Benedetto as active "since the early 1990's"; the two bars are plotted side by side for scale, even though no direct link is documented. Domain ages come from registry records and match the table below.</figcaption>
 </figure>
 ```
 
@@ -261,11 +261,11 @@ All descriptions are the firm's own. Entries marked ● are data-center business
 
 ## August 4, 2026: the company answers in person
 
-At the [community meeting of August 4](/meetings/2026-08-04-data-centers-are-coming/), **Tony and Paul Di Benedetto**, of Toronto, were in the back of the room, were called forward, and answered for Liberty. It is the first time anyone has spoken for the company at a public event in Americus. Everything in this section is what they said in the room; the recording is on this site and is the record.
+At the [August 4 community meeting](/meetings/2026-08-04-data-centers-are-coming/), **Tony and Paul Di Benedetto** of Toronto sat in the back of the room, were invited up to the front, and spoke for Liberty. That was the first time anyone had appeared in public in Americus on the company's behalf. Everything below reflects what they stated in the room (you can watch the full video on this site).
 
-That closes the gap this note opened with. Launch Capital Inc. is a Toronto firm; it is **Tony Di Benedetto's** firm by its own team page and page title; it lists Liberty Data Centers as the first entry in its published portfolio; and Tony Di Benedetto came to Americus and answered for Liberty in person. The people behind the proposal are Launch Capital's people.
+That clears up who is behind the proposal. Launch Capital Inc. is a Toronto firm led by **Tony Di Benedetto**; its website lists Liberty Data Centers first in its portfolio; and Tony Di Benedetto came to Americus to answer questions for Liberty in person.
 
-Two things it does not settle. It does not establish what office, if any, either man holds in Liberty GA USA LLC - speaking for a company at a public meeting is not the same as being its officer, and no corporate filing naming anyone has been retrieved; the searches that would settle it are listed under "Blocked" below. And Paul Di Benedetto is not named on Launch Capital's published team page, which lists Tony as CEO and Justin and Brianna Di Benedetto as associates, so his role in either company rests on his own account of it.
+Two questions remain open. Speaking for a company at a community meeting does not prove what formal title either brother holds in Liberty GA USA LLC, and no corporate filing naming its officers has been pulled yet (see "Blocked" below). Also, Paul Di Benedetto does not appear on Launch Capital's published team page (which lists Tony as CEO and Justin and Brianna Di Benedetto as associates), so his exact role rests on what he said at the meeting.
 
 | What they said on August 4 | What the record shows |
 |---|---|

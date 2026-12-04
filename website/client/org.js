@@ -79,29 +79,29 @@ export function joinSections({form = '', today = americusToday()} = {}) {
   const minutes = MINUTES.slice().sort((a, b) => b.date.localeCompare(a.date));
   return `<header class="contact-head">
       <p class="eyebrow"><span></span> JOIN US</p>
-      <h1>Come to a meeting. <em>Lend a hand.</em></h1>
-      <p class="lede">We are neighbors who read the documents, sit in the meetings and tell everyone else what we found. Our meetings are open to anyone who wants to come, and there is work for every kind of volunteer, whatever time you have.</p>
+      <h1>Come to a meeting or volunteer</h1>
+      <p class="lede">We are Sumter County residents reading the public records, sitting in on local board meetings, and sharing what we find. Everyone is welcome at our meetings, and we can use help whatever your schedule looks like.</p>
       <p class="contact-source">${escapeHtml(ORG.name)} · Georgia nonprofit corporation since ${escapeHtml(ORG.incorporated.label)}</p>
     </header>
 
     <section id="meetings">
-      <p class="eyebrow"><span></span> OUR NEXT MEETINGS</p>
-      <h2>${upcoming.length ? 'Pull up a chair.' : 'Next meeting to be announced.'}</h2>
+      <p class="eyebrow"><span></span> UPCOMING MEETINGS</p>
+      <h2>${upcoming.length ? 'Next group meetings' : 'Next meeting date coming soon'}</h2>
       ${upcoming.length
         ? `<ul class="join-meetings">${upcoming.map(meetingCard).join('')}</ul>`
-        : '<p class="contact-blurb">Sign up below and we will email you when the next one is set.</p>'}
-      <p class="contact-fineprint">Looking for city council or county commission meetings? They are on the <a href="/meetings/">public meeting calendar</a>.</p>
+        : '<p class="contact-blurb">Sign up below and we will email you once the next meeting is scheduled.</p>'}
+      <p class="contact-fineprint">Looking for city council or county commission meetings? Check the <a href="/meetings/">public meeting calendar</a>.</p>
     </section>
 
     <section id="volunteer">
       <p class="eyebrow"><span></span> VOLUNTEER</p>
-      <h2>Tell us how you can help.</h2>
+      <h2>Sign up to help</h2>
       ${form}
     </section>
 
     <section id="minutes">
       <p class="eyebrow"><span></span> MINUTES</p>
-      <h2>What we decided.</h2>
+      <h2>Group meeting minutes</h2>
       ${minutes.length
         ? `<ul class="join-docs">${minutes.map((row) => `<li><a href="${escapeHtml(row.href)}" target="_blank" rel="noopener">${escapeHtml(row.title)}</a><span>${escapeHtml(longDate(row.date))}, ${year(row.date)} · PDF</span></li>`).join('')}</ul>`
         : '<p class="contact-blurb">Approved minutes will be posted here.</p>'}
@@ -109,8 +109,8 @@ export function joinSections({form = '', today = americusToday()} = {}) {
 
     <section id="documents">
       <p class="eyebrow"><span></span> DOCUMENTS</p>
-      <h2>How we are governed.</h2>
+      <h2>Bylaws and governing records</h2>
       <ul class="join-docs">${DOCUMENTS.map((doc) => `<li><a href="${escapeHtml(doc.href)}" download>${escapeHtml(doc.title)} ↓</a><span>${escapeHtml(doc.detail)}</span></li>`).join('')}</ul>
-      <p class="contact-fineprint">Questions? Write to <a href="mailto:${escapeHtml(organizers.email)}">${escapeHtml(organizers.email)}</a>. Mail: ${escapeHtml(ORG.mailing)}.</p>
+      <p class="contact-fineprint">Questions? Email <a href="mailto:${escapeHtml(organizers.email)}">${escapeHtml(organizers.email)}</a> or write to ${escapeHtml(ORG.mailing)}.</p>
     </section>`;
 }

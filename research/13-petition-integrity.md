@@ -1,6 +1,6 @@
 # How the petition is verified
 
-The [petition on this site](/petition/) asks the city and county to adopt the drafted [joint moratorium resolution](/research/moratorium-resolution.pdf): an 18-month pause on data-center zoning, permitting and construction while both governments write an ordinance. This note documents how the Sumter Field Desk processes each signature, what it publishes, what it keeps private and the limits of its verification.
+The [petition on this site](/petition/) asks the city and county to adopt the draft [joint moratorium resolution](/research/moratorium-resolution.pdf): an 18-month pause on data center zoning, permitting, and construction while both governments write ordinances. Here is how we verify each signature, what gets published, what stays private, and what the process can and cannot prove.
 
 ## Counting rule
 
@@ -18,11 +18,11 @@ A signature can be withdrawn at any time from a second link in that same email. 
 
 ## One person, one signature
 
-Duplicate prevention is enforced by the database, not by application code: a unique constraint on the mailbox means two submissions of the same address cannot both succeed, even if they arrive at the same instant. Addresses are compared after normalisation, so `ann.lee+petition@gmail.com` and `annlee@gmail.com` reach one inbox and count once.
+Duplicate emails are blocked at the database level rather than only in app code: a unique constraint prevents the same address from being counted twice, even if two submissions arrive at the exact same moment. Addresses are normalized before checking, so `ann.lee+petition@gmail.com` and `annlee@gmail.com` resolve to the same inbox and count once.
 
-The mailbox is stored for comparison as a keyed hash (HMAC-SHA256 under a secret held only on the server), not as plain text, so a copy of the signature table on its own does not reveal who signed.
+Email addresses are stored for comparison as a keyed hash (HMAC-SHA256 using a server-only secret) instead of plain text, so a copy of the signature table alone does not expose who signed.
 
-Name-and-ZIP combinations that repeat are **flagged for a human to look at, never auto-rejected**. Two real people in one household genuinely can share a surname and a postal code.
+Repeated name-and-ZIP pairs are **flagged for a person to review rather than auto-rejected**, since two family members in the same house can share a last name and ZIP code.
 
 ## Rate limits
 
@@ -44,10 +44,10 @@ Paper signatures are entered by a named organizer, marked as paper and reported 
 
 Published:
 
-- Confirmed signatures broken out as **Sumter County residents**, **elsewhere in Georgia**, and **outside Georgia**, never merged into a single headline number.
-- Signatures collected on paper, on their own line.
-- The number of submissions still waiting on an unopened confirmation email.
-- Name, town and comment **only for signers who ticked the box asking to be listed**. Signing without being listed counts exactly the same.
+- Confirmed signatures broken out as **Sumter County residents**, **elsewhere in Georgia**, and **outside Georgia** (reported separately instead of rolled into one headline number).
+- Paper signatures collected in person, on their own line.
+- The number of submissions still waiting for someone to click their confirmation email.
+- Name, town, and comment **only for signers who checked the box asking to be listed**. Your signature counts the same either way.
 
 Never published, and never released:
 
@@ -56,20 +56,20 @@ Never published, and never released:
 - IP addresses. Only a hashed network prefix (a /24 or /48, not the address) is stored at all.
 - Internal review flags for any individual signature.
 
-The full list with contact details is not posted publicly. It can be produced for an authorized recipient (the City Council or the City Clerk, the Board of Commissioners or the County Clerk) under controlled conditions, on request from the organizers. The same list goes to both: this is one petition presented to two governing bodies, not two collections of signatures.
+The full list with contact details is kept off the public site. Organizers can deliver it under controlled conditions to authorized recipients (the City Council or City Clerk, and the Board of Commissioners or County Clerk). The same combined list goes to both governments because this is one petition addressed to both boards.
 
-## Making the totals checkable later
+## Audit snapshots
 
-Periodically the desk records an **audit snapshot**: the totals at that moment, the number of rows behind them, and a SHA-256 hash of a canonical export of the confirmed signatures. Each snapshot also records the hash of the one before it, forming a chain. Anyone holding an earlier published snapshot can therefore detect a later silent edit to the signature list. The snapshot log is public at [`/api/petition/moratorium/snapshots`](/api/petition/moratorium/snapshots).
+Periodically we record an **audit snapshot** logging the current totals, row count, and a SHA-256 hash of the confirmed signatures list, along with the previous snapshot's hash to form a chain. Anyone who saved an earlier snapshot can verify that the signature list has not been silently altered afterward. The public snapshot log is at [`/api/petition/moratorium/snapshots`](/api/petition/moratorium/snapshots).
 
-## What this does not prove
+## Limits of what this proves
 
-The system has these limits:
+Keep these limits in mind:
 
-- **Email confirmation is not identity verification.** It proves control of an email address. It does not prove the signer's name or residence. A person with several mailboxes can sign more than once, and locality is based on the ZIP the signer provides.
-- **It is not a legal instrument.** Signing here is a public expression of support. If Georgia law or the Americus zoning code provides for a formal protest petition, which typically requires wet signatures from property owners of record within a set distance, that is a separate process with separate requirements, and an online form does not satisfy it. Whether either government has such a procedure is an open question this desk has not settled; the [records note](11-open-government.md) explains how to ask for the answer in writing.
-- **Turnstile cannot stop every bot.** It raises the cost of automation and works alongside email confirmation, rate limits, duplicate checks and organizer review.
-- **The desk can be wrong.** If you believe a signature is fraudulent, including one in your own name that you did not put there, write to the organizers at contact@scc4t.com, or through the [contact page](/contact/), and it will be removed and the totals corrected in public.
+- **Email confirmation proves mailbox access, not ID.** It confirms someone controls the email address entered, without proving their legal name or home address. Someone with multiple email addresses could try signing twice, and location tiers rely on the ZIP code a signer enters.
+- **This is an advocacy petition, not a formal legal filing.** If Georgia law or Americus zoning rules provide for a formal protest petition (which usually requires wet-ink signatures from nearby property owners of record), an online petition does not replace that process. Whether either local code includes that procedure is an open question; our [records guide](11-open-government.md) explains how to ask in writing.
+- **Turnstile cannot block every bot.** It raises the cost of automated spam and works alongside email confirmation, rate limits, duplicate checks, and organizer review.
+- **Mistakes can happen.** If you spot a questionable signature, or see your own name listed when you did not sign, email the organizers at contact@scc4t.com or reach out via the [contact page](/contact/) so we can remove it and update the counts publicly.
 
 ## Corrections
 

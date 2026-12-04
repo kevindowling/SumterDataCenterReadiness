@@ -86,8 +86,8 @@ export function initInstallPrompt() {
     deferred = event;
     if (!ready) return;
     const {close} = panel({
-      title: 'Install the Field Desk',
-      body: 'Keep the map and the research notes one tap away, and readable offline.',
+      title: 'Save to your home screen',
+      body: 'Keep the map and research notes one tap away, even when offline.',
       actions: '<button class="install-go" data-install>Install</button>',
     });
     document.querySelector('[data-install]')?.addEventListener('click', async () => {

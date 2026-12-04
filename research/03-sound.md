@@ -1,8 +1,8 @@
 # Could residents hear it?
 
-## Short answer
+## Summary
 
-Yes, depending on the equipment, distance, terrain, weather and mitigation. Evidence supports concern about persistent low-frequency hum. It does not establish that inaudible data-center infrasound causes a broad range of diseases.
+Yes, depending on the equipment chosen, distance to homes, terrain, weather, and sound barriers. Research backs up concerns about constant low-frequency hum disturbing sleep and daily life, though medical studies have not established that inaudible infrasound from data centers causes chronic disease.
 
 ## Why one dBA number is not enough
 
@@ -17,28 +17,28 @@ That means [a meter can correctly display a modest dBA result](https://www.natur
 - Weather and equipment operating logs
 - Both outdoor receiving properties and affected indoor rooms
 
-## What the evidence supports
+## What studies show
 
-### Supported
+### Supported by evidence
 
-- Persistent industrial hum can cause annoyance and disturb sleep or concentration.
-- [Residents have complained](https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf) at data-center sites that complied with ordinary dBA limits.
-- Low-frequency sound travels and penetrates building envelopes differently from speech-frequency sound.
-- Occupational hearing-loss limits are not suitable community quality-of-life standards.
+- Constant industrial hum can disrupt sleep, concentration, and quality of life.
+- [Residents have filed noise complaints](https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf) near data centers that stayed within standard dBA ordinances.
+- Low-frequency noise passes through house walls and windows more easily than higher-pitched sounds.
+- Workplace OSHA hearing-loss rules are meant for 8-hour factory shifts, leaving out 24-hour residential comfort.
 
-### Not established
+### Not established by evidence
 
-- That every data center emits problematic infrasound
-- That inaudible environmental infrasound from data centers has been proven to cause vertigo, cardiovascular disease, or other chronic illness
-- That a frequency by itself determines a universal safe setback
+- That every data center produces problematic infrasound
+- That inaudible infrasound from data centers has been proven to cause vertigo, heart disease, or other chronic illnesses
+- That a single setback distance works safely for every site regardless of equipment
 
-[Controlled studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10032045/) generally have not detected acute physiological or sleep effects from infrasound at or below perception thresholds. Long-term residential evidence remains limited.
+[Controlled studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10032045/) generally have not found immediate physical or sleep impacts from infrasound below the level people can hear, though long-term residential studies remain scarce.
 
-## Distance is not a guarantee
+## Why distance alone may not solve it
 
-For a compact source in open space, sound starts with a rule of thumb of about **6 dB reduction per doubling of distance**. Real campuses are more complicated: rows of fans behave differently from a point source, multiple units combine, buildings reflect sound, and wind or nighttime inversions can improve propagation.
+For a single compact noise source outdoors, sound drops by roughly **6 dB each time you double the distance**. Full data center campuses behave differently: long rows of cooling fans add together, building walls bounce sound, and wind or nighttime temperature inversions can carry noise farther than usual.
 
-Low frequencies have long wavelengths, about 56 feet at 20 Hz and 18 feet at 63 Hz, so ordinary walls and small barriers are less effective than they are against higher-frequency sound.
+Low frequencies also have long wavelengths (around 56 feet at 20 Hz and 18 feet at 63 Hz), so standard fences and thin berms block much less of that hum than they do higher-pitched noise.
 
 ## Practical ordinance protections
 
@@ -58,6 +58,6 @@ The limit does not say whether it is A- or C-weighted, and it sets no nighttime,
 - A rapid complaint and retesting process
 - Enforceable mitigation, including equipment changes or reduced nighttime operation
 
-## Safe public statement
+## Bottom line
 
-> Data-center low-frequency noise is a legitimate siting and quality-of-life issue. The evidence supports frequency-aware measurement and enforceable prevention. It does not support presenting every reported symptom as medically proven infrasound injury.
+> Low-frequency hum from data centers is a real quality-of-life concern for nearby homes, and ordinances work best when they measure low frequencies directly and require verified testing. At the same time, public comments should stick to sleep disruption and measurable noise rather than claiming proven medical harm from inaudible infrasound.

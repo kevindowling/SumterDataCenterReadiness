@@ -164,8 +164,8 @@ const topbar = () => `
       <img class="brand-seal" src="/assets/icons/seal.svg" width="38" height="38" alt="Sumter County Citizens for Transparency" /><span><b>SUMTER CITIZENS FOR TRANSPARENCY</b><small>COMMUNITY RESEARCH DESK</small></span>
     </button>
     <div class="top-actions">
-      <span class="edition">COMMUNITY RESEARCH EDITION</span>
-      <button class="search-button" data-search><kbd>/</kbd> Search the desk</button>
+      <span class="edition">SUMTER COUNTY COMMUNITY RESEARCH</span>
+      <button class="search-button" data-search><kbd>/</kbd> Search</button>
       <button class="source-link" data-join>Join us ↗</button>
       <button class="source-link" data-petition>Sign the petition ↗</button>
       <button class="source-link" data-doc="start">Research notes ↗</button>
@@ -352,7 +352,7 @@ function deckSlide(slide, index) {
     </figure>
     ${slide.lines.length ? `<div class="deck-text">
       ${slide.lines.map((line) => `<p>${escapeHtml(line)}</p>`).join('')}
-      ${slide.transcribed ? '<p class="deck-transcribed">The words on this slide are part of a pasted-in picture. Typed out here by hand so they can be read, searched and spoken aloud.</p>' : ''}
+      ${slide.transcribed ? '<p class="deck-transcribed">The text on this slide was originally a pasted image, typed out here so it can be searched and read by screen readers.</p>' : ''}
     </div>` : ''}
     ${clip ? `<figure class="deck-clip">
       <video controls preload="none" playsinline width="720" height="1280"
@@ -382,7 +382,7 @@ function slidesPage() {
         <b>Download the slides ↓</b>
         <span>${escapeHtml(DECK.pdf.meta)}. The ${clips} clips do not play in a PDF; they are on this page.</span>
       </a>
-      <p class="deck-note">Reproduced from the speaker's deck. The argument and figures are his and have not been independently checked by the Field Desk. ${escapeHtml(DECK.source)}</p>
+      <p class="deck-note">Shown as presented by the speaker. We have not independently verified the claims or numbers on these slides. ${escapeHtml(DECK.source)}</p>
     </header>
     <ol class="deck-slides">${DECK.slides.map(deckSlide).join('')}</ol>
     <p class="deck-foot"><a href="${meetingPath(DECK.meeting)}">Back to the ${escapeHtml(longDate(DECK.date))} meeting, and the recording →</a></p>
@@ -442,10 +442,10 @@ function meetingsPage() {
   return `${topbar()}<main class="meetings">
     <section class="meetings-head">
       <p class="eyebrow"><span></span> PUBLIC MEETINGS</p>
-      <h1>The decisions get made <em>in these rooms.</em></h1>
-      <p class="lede">The county and city hold public meetings each month. Find the dates, locations and published speaker sign-up rules here. For city meetings, the list opens thirty minutes before the meeting and closes when it starts.</p>
-      <p class="meetings-provenance">Dates were copied by hand from each body's posted calendar and last checked ${escapeHtml(longDate(CONFIRMED_ON))}, ${CONFIRMED_ON.slice(0, 4)}. Agendas are published closer to the meeting; confirm the details before you travel.</p>
-      <p class="meetings-note">The <strong>${escapeHtml(BODIES.pda.name)}</strong>, which signed the development agreement and conveyed the land, has posted its full 2026 schedule: the second Monday of each month at 4:00 p.m., at 409 Elm Avenue. The <a href="${BODIES.authority.calendar}" target="_blank" rel="noreferrer">Development Authority</a> posts individual dates, sometimes only days ahead. If no date appears here, none had been posted when this calendar was last checked.</p>
+      <h1>Upcoming city and county meetings</h1>
+      <p class="lede">The county commission and city council meet each month. Check dates, locations, and speaker sign-up rules below. At city council meetings, the speaker sign-up sheet opens 30 minutes before the meeting and closes when it starts.</p>
+      <p class="meetings-provenance">Dates were copied from each board's posted calendar and last checked ${escapeHtml(longDate(CONFIRMED_ON))}, ${CONFIRMED_ON.slice(0, 4)}. Because agendas come out closer to each meeting, double-check before heading over.</p>
+      <p class="meetings-note">The <strong>${escapeHtml(BODIES.pda.name)}</strong>, which signed the development agreement and deeded the land, posted its 2026 schedule for the second Monday of each month at 4:00 p.m. at 409 Elm Avenue. The <a href="${BODIES.authority.calendar}" target="_blank" rel="noreferrer">Development Authority</a> posts dates individually, sometimes only a few days ahead, so an empty calendar here just means no date was posted when we last checked.</p>
       ${calendarIsStale(today) ? `<p class="meetings-stale">This calendar has not been refreshed since ${escapeHtml(monthLabel(STALE_AFTER.slice(0, 7)))}. Check the <a href="${BODIES.commission.calendar}" target="_blank" rel="noreferrer">county calendar</a> and the <a href="${BODIES.council.calendar}" target="_blank" rel="noreferrer">city agenda portal</a> directly.</p>` : ''}
     </section>
     <section class="meetings-list">
@@ -524,8 +524,8 @@ function meetingPage(id) {
       <p>${meeting.sourceNote
         ? escapeHtml(meeting.sourceNote)
         : meeting.status === 'confirmed'
-          ? `Read off ${escapeHtml(meeting.name)}'s own posted calendar and checked in by hand on ${escapeHtml(longDate(CONFIRMED_ON))}, ${CONFIRMED_ON.slice(0, 4)}.`
-          : 'This date has not been confirmed against a posted calendar.'}</p>
+          ? `Copied from ${escapeHtml(meeting.name)}'s posted calendar on ${escapeHtml(longDate(CONFIRMED_ON))}, ${CONFIRMED_ON.slice(0, 4)}.`
+          : 'This date has not been confirmed against an official posted calendar.'}</p>
       <p class="meeting-source-links">
         ${meeting.source ? `<a href="${meeting.source}" target="_blank" rel="noreferrer">The posted calendar ↗</a>` : ''}
         ${meeting.agendas ? `<a href="${meeting.agendas}" target="_blank" rel="noreferrer">Agendas and minutes ↗</a>` : ''}
@@ -567,8 +567,8 @@ function home() {
     <section class="hero hero-wide">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> CITIZEN RESEARCH FOR SUMTER COUNTY</p>
-        <h1>Bring facts.<br />Ask for <em>answers.</em></h1>
-        <p class="lede">The planned four-building campus has a 400 MW IT load. This community report separates documented local facts from planning scenarios and unanswered project questions.</p>
+        <h1>Proposed Americus Data Center: What We Know</h1>
+        <p class="lede">Planning documents describe a four-building, 400 MW IT-load campus. This site separates verified public records from estimated scenarios and open questions.</p>
         <div class="hero-actions"><button data-petition>Sign the moratorium petition <span>→</span></button><button class="quiet" data-doc="start">Start with what is known</button></div>
         <div class="evidence-legend"><span class="verified">Verified fact</span><span class="scenario">Scale scenario</span><span class="unknown">Project unknown</span><span class="recommendation">Recommendation</span></div>
       </div>
@@ -577,7 +577,7 @@ function home() {
     ${speakBand()}
     ${recapBanner()}
     <section class="status-strip meeting-strip">
-      <div><small>COMMUNITY PURPOSE</small><b class="meeting-address">ASK BEFORE APPROVAL</b><span>facts, conditions, and accountability</span></div>
+      <div><small>OUR GOAL</small><b class="meeting-address">GET ANSWERS BEFORE A VOTE</b><span>facts, clear conditions, and accountability</span></div>
       ${communityCell()}
     </section>
   </main>${searchPanel()}`;
@@ -596,18 +596,18 @@ function mapSection() {
   return `<header class="map-head">
       <div>
         <p class="eyebrow"><span></span> SITE MAP · PARCEL 64-17</p>
-        <h1>What is <em>around</em> it.</h1>
-        <p class="lede">301 Brady Road: 125.1 acres zoned Industrial. The map queries the City of Americus &amp; Sumter County public GIS service for the county's current records. Use the controls at top right to choose layers, and click the map for details.</p>
+        <h1>Map of the proposed site and surrounding area</h1>
+        <p class="lede">301 Brady Road (125.1 acres, zoned Industrial). This map pulls parcel, district, and flood records from the City of Americus and Sumter County public GIS service. Use the layer menu in the top right to toggle views, and click any feature for details.</p>
       </div>
       <form class="map-locate" data-locate>
         <label for="map-address">FIND YOUR ADDRESS</label>
         <div><input id="map-address" name="address" placeholder="e.g. 307 E Lamar St" autocomplete="street-address" /><button type="submit">Locate</button></div>
-        <p class="map-locate-result" id="map-locate-result">See how far your home is from the parcel, and which ring it falls in.</p>
+        <p class="map-locate-result" id="map-locate-result">Check how far your home is from the site and which distance ring it falls inside.</p>
       </form>
     </header>
     <div class="map-frame"><div id="site-map"></div></div>
     <p class="map-status" id="map-status">LOADING COUNTY GIS LAYERS…</p>
-    <p class="map-note"><b>Arrows point downstream.</b> Flow direction comes from USGS NHDPlus High Resolution, whose flowlines are digitized in the direction of flow; the county's own creek layer records no direction at all. Line thickness follows stream order, and arrows are drawn on order-2 and larger streams only. Other sources: Sumter County / City of Americus public ArcGIS services (parcels, districts, flood zones, hydrology, schools, points of interest); Esri World Imagery; OpenStreetMap. Ring population counts are from the May 2025 county GIS residential analysis. This map is for public information and is not a legal survey.</p>`;
+    <p class="map-note"><b>Arrows point downstream.</b> Stream flow directions come from USGS NHDPlus High Resolution (the county's creek layer does not include flow direction). Thicker lines mark larger streams, and arrows appear on order-2 and larger streams. Other layers come from Sumter County and City of Americus public ArcGIS services (parcels, districts, flood zones, hydrology, schools, and points of interest), Esri World Imagery, and OpenStreetMap. Population counts inside each distance ring are from the May 2025 county GIS residential analysis. Provided for public information only, not a legal survey.</p>`;
 }
 
 function siteMap() {
@@ -741,9 +741,9 @@ function boardView() {
   if (!user) {
     return `${topbar()}<main class="community"><section class="community-gate">
       <p class="eyebrow"><span></span> MESSAGE BOARD</p>
-      <h1>Sign in to <em>post.</em></h1>
-      <p class="lede">Discuss the proposal, public meetings and local reports with other residents. An account is required to read or post.</p>
-      <div class="hero-actions">${isConfigured() ? '<button data-login>Sign in or create an account <span>→</span></button>' : '<button disabled>Sign-in not configured yet</button>'}<button class="quiet" data-home>Back to the research desk</button></div>
+      <h1>Sign in to post</h1>
+      <p class="lede">Discuss the data center proposal, local meetings, and public records with other residents. You need an account to read or post here.</p>
+      <div class="hero-actions">${isConfigured() ? '<button data-login>Sign in or create an account <span>→</span></button>' : '<button disabled>Sign-in not configured yet</button>'}<button class="quiet" data-home>Back to the home page</button></div>
     </section></main>${searchPanel()}`;
   }
 
@@ -778,8 +778,8 @@ function boardView() {
 
   return `${topbar()}<main class="board">
     <p class="eyebrow"><span></span> MESSAGE BOARD${board.admin ? ' · MODERATOR' : ''}</p>
-    <h1>What neighbors are <em>saying.</em></h1>
-    <p class="lede">Discuss the proposal, public meetings and local reports. Posts display your account name. Keep claims accurate and sources clear.</p>
+    <h1>Community message board</h1>
+    <p class="lede">Compare notes with neighbors on the data center proposal, local meetings, and public records. Your account name appears next to your posts.</p>
     ${notice}
     <form class="board-form new-thread" data-new-thread>
       <label for="thread-title">START A THREAD</label>
@@ -1110,8 +1110,8 @@ function recordsPage() {
       <div class="record-list">${visible.map(recordItem).join('') || '<p class="record-meta">None.</p>'}</div>`;
   return `${topbar()}<main class="board records">
     <p class="eyebrow"><span></span> OPEN RECORDS LOG${records.admin ? ' · ORGANIZER' : ''}</p>
-    <h1>Who asked for <em>what.</em></h1>
-    <p class="lede">Records requests residents have filed with the city, the county and the Development Authority, and what came back. Check here before you file: a neighbor may already have the documents. When you do file, log it so the next person can find you. <a href="${docPath('records')}">How to file a Georgia open records request →</a></p>
+    <h1>Public records requests</h1>
+    <p class="lede">Open records requests filed by residents with the city, county, and Development Authority, along with what came back. Check here before filing so you do not duplicate a neighbor's request, and log your own once sent. <a href="${docPath('records')}">How to file a Georgia open records request →</a></p>
     ${notice}
     ${action}
     ${recordsQueue()}
@@ -1496,13 +1496,13 @@ function petitionForm() {
       <textarea name="comment" rows="3" maxlength="${LIMITS.comment}" placeholder="One or two sentences the council will read.">${escapeHtml(d.comment || '')}</textarea>
     </label>
     <label class="form-check"><input type="checkbox" name="consent" required${ticked('consent')} /> <span>I am a real person, I live at the address I gave, and I am signing this petition only once.</span></label>
-    <label class="form-check"><input type="checkbox" name="publicDisplay"${ticked('publicDisplay')} /> <span>Show my name, town and comment on this page. Leave unticked to be counted without being listed, your signature counts either way.</span></label>
+    <label class="form-check"><input type="checkbox" name="publicDisplay"${ticked('publicDisplay')} /> <span>Show my name, town, and comment on this page (optional; your signature counts either way).</span></label>
     <div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off" /></label></div>
     ${siteKey() ? `<div id="turnstile" class="cf-turnstile turnstile" data-sitekey="${escapeHtml(siteKey())}" data-action="turnstile-spin-v2"></div>` : ''}
-    ${siteKey() && turnstileFault ? '<p class="form-fineprint">The anti-bot check will not run in this browser. You can still sign. An organizer will confirm this one by hand.</p>' : ''}
+    ${siteKey() && turnstileFault ? '<p class="form-fineprint">The anti-bot check will not run in this browser. You can still sign, and an organizer will confirm it manually.</p>' : ''}
     ${petitionView.formError ? `<p class="board-notice error">${escapeHtml(petitionView.formError)}</p>` : ''}
     <button type="submit" ${disabled}>${petitionView.submitting ? 'Sending the confirmation…' : 'Sign the petition'}</button>
-    <p class="form-fineprint">Your signature is not counted until you open the confirmation link we email you. Your email address and ZIP are never published, and every signature can be withdrawn from a link in that same email. <a href="/doc/petition/">How signatures are verified and counted →</a></p>
+    <p class="form-fineprint">Your signature is counted once you click the confirmation link we email you. Your email address and ZIP are never shown publicly, and you can withdraw your signature at any time using a link in that same email. <a href="/doc/petition/">How signatures are verified and counted →</a></p>
   </form>`;
 }
 
@@ -1767,8 +1767,8 @@ function volunteersPage() {
        <div class="record-list">${volunteerList.volunteers.map(volunteerCard).join('') || '<p class="record-meta">No sign-ups yet.</p>'}</div>`;
   return `${topbar()}<main class="board records">
     <p class="eyebrow"><span></span> VOLUNTEERS · ORGANIZER</p>
-    <h1>Who offered <em>to help.</em></h1>
-    <p class="lede">Sign-ups from the <a href="/join/">Join us</a> page, newest first. Each one was also emailed to ${escapeHtml(organizers.email)}. Not public.</p>
+    <h1>Volunteer sign-ups</h1>
+    <p class="lede">Sign-ups from the <a href="/join/">Join us</a> page, newest first. Each sign-up is also emailed to ${escapeHtml(organizers.email)}. Visible to organizers only.</p>
     ${body}
   </main>${searchPanel()}`;
 }
@@ -1924,16 +1924,16 @@ function community() {
   document.title = 'Community Desk - Sumter Field Desk';
   if (!user) {
     return `${topbar()}<main class="community"><section class="community-gate">
-      <p class="eyebrow"><span></span> COMMUNITY DESK</p>
-      <h1>Sign in to <em>join.</em></h1>
-      <p class="lede">Sign in for the message board and surveys. Research notes and the petition are open to everyone.</p>
-      <div class="hero-actions">${isConfigured() ? '<button data-login>Sign in or create an account <span>→</span></button>' : '<button disabled>Sign-in not configured yet</button>'}<button class="quiet" data-home>Back to the research desk</button></div>
+      <p class="eyebrow"><span></span> COMMUNITY AREA</p>
+      <h1>Sign in to join the conversation</h1>
+      <p class="lede">Sign in to use the message board and community survey. All research pages and the petition are open without an account.</p>
+      <div class="hero-actions">${isConfigured() ? '<button data-login>Sign in or create an account <span>→</span></button>' : '<button disabled>Sign-in not configured yet</button>'}<button class="quiet" data-home>Back to the home page</button></div>
     </section></main>${searchPanel()}`;
   }
   return `${topbar()}<main class="community"><section class="community-home">
-    <p class="eyebrow"><span></span> COMMUNITY DESK</p>
-    <h1>Welcome, <em>${escapeHtml((user.given_name || user.name || 'neighbor').split(' ')[0])}.</em></h1>
-    <p class="lede">Use the community tools below. Features marked “coming soon” are still in development; the public research notes remain available if the community server is offline.</p>
+    <p class="eyebrow"><span></span> COMMUNITY AREA</p>
+    <h1>Welcome, ${escapeHtml((user.given_name || user.name || 'neighbor').split(' ')[0])}</h1>
+    <p class="lede">Pick a tool below. Anything marked "coming soon" is still being built; the public research pages stay available even when the community server is offline.</p>
     <p class="server-status" id="server-status">CHECKING THE COMMUNITY SERVER…</p>
     <p class="stance-line">${stance
       ? `YOUR STANCE: ${stanceOptions.find((option) => option.key === stance)?.title.toUpperCase() || stance} · <button class="strip-link" data-survey-open>CHANGE</button>`
@@ -2027,7 +2027,7 @@ function nextDocument(doc, offset) {
 }
 
 function searchPanel() {
-  return `<div class="search-overlay ${searchOpen ? 'open' : ''}" data-overlay><section role="dialog" aria-modal="true" aria-label="Search research"><header><span>SEARCH THE FIELD DESK</span><button data-close aria-label="Close search">×</button></header><label><i>⌕</i><input id="search-input" placeholder="Try water, generators, meeting, or 100 MW…" autocomplete="off" /><kbd>ESC</kbd></label><p class="search-hint">Ten notes · exact phrase search</p><div id="search-results">${searchResults('')}</div></section></div>`;
+  return `<div class="search-overlay ${searchOpen ? 'open' : ''}" data-overlay><section role="dialog" aria-modal="true" aria-label="Search research"><header><span>SEARCH RESEARCH PAGES</span><button data-close aria-label="Close search">×</button></header><label><i>⌕</i><input id="search-input" placeholder="Try water, generators, meeting, or 100 MW…" autocomplete="off" /><kbd>ESC</kbd></label><p class="search-hint">${documents.length} pages · exact phrase search</p><div id="search-results">${searchResults('')}</div></section></div>`;
 }
 
 function searchResults(query) {

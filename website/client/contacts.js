@@ -22,7 +22,7 @@
 export const organizers = {
   group: 'Sumter County Citizens for Transparency',
   email: 'contact@scc4t.com',
-  blurb: 'Two neighbors maintain this site. Send corrections, documents, petition questions or offers to help.',
+  blurb: 'This site is maintained by two local volunteers. Email us if you spot an error, have documents to share, or want to help out.',
   // Names as they appear on the group's own event flyer.
   people: [
     {name: 'Kirk Lyman-Barner', role: 'Organizer'},
@@ -30,7 +30,7 @@ export const organizers = {
   ],
   // What the group will and will not do with a message. Stated plainly because
   // the people most worth hearing from are the ones with the most to lose.
-  privacy: 'Messages go to the organizers, not a government office. We will ask before publishing your name or message.',
+  privacy: 'Your message comes straight to our volunteer inbox. We will always ask your permission before posting your name or anything you send.',
 };
 
 // --- The two governing bodies ------------------------------------------------
@@ -43,7 +43,7 @@ export const bodies = [
     name: 'Sumter County Board of Commissioners',
     short: 'Sumter County',
     // Why a resident would write to this body rather than the other one.
-    jurisdiction: 'Unincorporated Sumter County: everything outside the Americus city limits. The county votes on the moratorium for that ground, and on county zoning and permitting.',
+    jurisdiction: 'Unincorporated Sumter County, which covers everything outside the Americus city limits. The commissioners vote on county zoning, permitting, and the moratorium for county land.',
     address: '500 West Lamar Street, Suite 100, Americus, GA 31709',
     mailing: 'P.O. Box 295, Americus, GA 31709',
     phone: '(229) 928-4500',
@@ -71,14 +71,14 @@ export const bodies = [
     id: 'city',
     name: 'Mayor and City Council of the City of Americus',
     short: 'City of Americus',
-    jurisdiction: 'Inside the Americus city limits. The council votes on the moratorium for the city, and on the city zoning ordinance the draft would pause.',
+    jurisdiction: 'Inside the Americus city limits. The city council votes on city zoning rules and on adopting the moratorium for the city.',
     address: 'City Hall, 101 West Lamar Street, Americus, GA 31709',
     phone: '(229) 924-4411',
     altPhone: 'City Hall: (229) 924-3650',
     website: 'https://www.americusga.gov/',
     websiteLabel: 'americusga.gov',
     hours: 'Monday–Friday, 8:00 a.m.–5:00 p.m.',
-    meetings: ['Regular monthly meeting of the Mayor and City Council. Check the city for the current date and time before you go.'],
+    meetings: ['Regular monthly meeting of the Mayor and City Council. Double-check the city calendar for the current date and time before heading over.'],
     meetingPlace: 'Council meetings have been held at the Russell Thomas Jr. Public Safety Building, Lee Street.',
     roster: [
       {seat: 'Mayor', name: 'Travis Rush', email: 'trush@americusga.gov'},
@@ -108,7 +108,7 @@ export const publicComment = {
     'A sign-up sheet is available 30 minutes before the meeting.',
     'You cannot yield your time to someone else, and you cannot speak beyond five minutes.',
   ],
-  note: 'The county runs its own meetings; ask the county clerk at (229) 928-4500 how public comment is handled at a work session or regular meeting before you plan on speaking.',
+  note: 'The county commission sets its own rules; call the county clerk at (229) 928-4500 before going if you plan to speak at a county work session or regular meeting.',
   source: {label: 'City of Americus public comment notice', href: 'https://www.americusga.gov/'},
 };
 
@@ -117,45 +117,45 @@ export const publicComment = {
 export const approach = [
   {
     key: 'write',
-    title: 'Write to them',
+    title: 'Send an email',
     time: '15 minutes',
-    summary: 'Start with your district representative and write in your own words.',
+    summary: 'Start with the member for your district and put it in your own words.',
     steps: [
-      'Write to the member who represents where you live, and copy the chairman or mayor. Identify your district so the official knows you are a constituent.',
-      'Put your request in the first sentence ("please vote to adopt the 18-month data center moratorium"), then give your name and where you live.',
-      'Give one concrete reason for your position, such as your well, road, power bill or view.',
-      'Ask a direct question that you want the official to answer.',
-      'Keep the message brief, civil and specific.',
+      'Email the commissioner or council member for your district, and copy the chairman or mayor. Mention your district so they know you live there.',
+      'State what you are asking for right in the first line (for example, "Please vote for the 18-month data center moratorium"), then include your name and neighborhood or address.',
+      'Share one specific concern that hits close to home, like your well water, nearby roads, power bills, or property.',
+      'Include a clear question you would like them to answer.',
+      'Keep it short, polite, and to the point.',
     ],
-    fineprint: 'Correspondence about county or city business held in an official\'s account is itself a public record under O.C.G.A. § 50-18-70(b)(2), including yours.',
+    fineprint: 'Keep in mind that emails sent to local officials about city or county business become public records under Georgia law (O.C.G.A. § 50-18-70(b)(2)).',
   },
   {
     key: 'speak',
     title: 'Speak at a meeting',
     time: 'An evening',
-    summary: 'City meetings allow five speakers for five minutes each; sign up the same day.',
+    summary: 'City council allows five speakers for five minutes each, so arrive early to sign up.',
     steps: [
-      'Decide which body you are addressing. The city and the county meet separately, on different nights, and each votes only for the ground it governs.',
-      'Get on the list early: only five people speak at a city meeting, and the sign-up sheet opens 30 minutes before.',
-      'Write out what you will say and read it aloud once against a clock. Five minutes is about 600 words.',
-      'Bring a printed copy for the clerk so the full text can be retained with the meeting record.',
-      'State your name and district at the beginning.',
+      'Check which board is meeting. The city council and county commission meet on separate nights and vote on different areas.',
+      'Get there early to sign up. Only five speakers are allowed at city meetings, and the sign-up sheet goes out 30 minutes before the meeting starts.',
+      'Write down what you plan to say and time yourself reading it aloud. Five minutes is roughly 600 words.',
+      'Bring a printed copy to hand to the clerk so your full remarks go into the meeting record.',
+      'Give your name and district before you start.',
     ],
   },
   {
     key: 'ask',
-    title: 'Ask for the records',
+    title: 'Request public records',
     time: 'Three business days',
-    summary: 'Request the documents behind a decision and track the three-business-day response period.',
+    summary: 'Ask for the paperwork behind a decision. Agencies have three business days to respond.',
     steps: [
-      'Send a written request to the agency\'s records custodian. Writing is not legally required, but only a written request carries the Act\'s enforcement provisions (§ 50-18-71(b)(3)).',
-      'You do not have to say why you want it. Purpose is irrelevant to the right of access, and the right extends to requesters outside Georgia (§ 50-18-71(a)).',
-      'The agency has three business days to produce the records for inspection, or, in the same three days, to describe what exists and give a timetable (§ 50-18-71(b)(1)(A)).',
-      'Ask for electronic records in the format the agency keeps them in, including message headers and attachments (§ 50-18-71(f)).',
-      'If any part is denied, the agency must cite the specific code section, subsection and paragraph in writing, and must still produce the parts that are not exempt (§§ 50-18-71(d), 50-18-72(b)).',
+      'Send your request in writing to the agency\'s records custodian. Oral requests are allowed, but only written requests trigger the law\'s enforcement rules (§ 50-18-71(b)(3)).',
+      'You do not need to explain why you want the records, and anyone (even outside Georgia) can request them (§ 50-18-71(a)).',
+      'The agency has three business days to hand over the records, or to tell you what exists and give a schedule for when you can get them (§ 50-18-71(b)(1)(A)).',
+      'Ask for digital files in the format the agency already keeps them in, including email headers and attachments (§ 50-18-71(f)).',
+      'If an agency holds anything back, it must cite the exact state law section in writing and still release everything else (§§ 50-18-71(d), 50-18-72(b)).',
     ],
-    fineprint: 'The first quarter hour of staff time is free, copies are generally capped at 10¢ a page, and there is no fee to simply inspect records routinely open to the public, such as deeds, ordinances and zoning maps.',
-    link: {href: '/records/', label: 'Check the open records log before you file, and log your request there →'},
+    fineprint: 'The first 15 minutes of staff search time are free, paper copies are usually capped at 10 cents a page, and there is no fee just to look at routine public records like deeds, ordinances, and zoning maps.',
+    link: {href: '/records/', label: 'Check our open records log before you file, or add your request →'},
   },
 ];
 
@@ -164,28 +164,28 @@ export const approach = [
 // law, and the verification status of every line.
 export const rights = [
   {
-    title: 'Every meeting is open',
-    detail: 'O.C.G.A. § 50-14-1(b)(1): "all meetings shall be open to the public." That covers the county commission, the city council, and their boards and authorities, including planning and zoning.',
+    title: 'Public meetings must be open',
+    detail: 'Under O.C.G.A. § 50-14-1(b)(1), "all meetings shall be open to the public." That applies to the county commission, the city council, and local boards like planning and zoning.',
   },
   {
-    title: 'Records are open by default',
-    detail: 'O.C.G.A. § 50-18-70(a): public records "should be made available without delay." The Act is construed broadly and its exceptions narrowly, so the burden sits on the agency to justify withholding, not on you to justify asking.',
+    title: 'Records are open unless an exemption applies',
+    detail: 'Under O.C.G.A. § 50-18-70(a), public records "should be made available without delay." If an agency wants to withhold something, it has to prove a legal exemption applies.',
   },
   {
-    title: 'Three business days, in writing',
-    detail: 'An agency must produce records for inspection within three business days, or within those same three days describe what exists and say when you can see it (§ 50-18-71(b)(1)(A)).',
+    title: 'Three-business-day response deadline',
+    detail: 'Agencies have three business days to provide records, or at least list what they have and tell you when you can inspect them (§ 50-18-71(b)(1)(A)).',
   },
   {
-    title: 'A private company\'s records can still be public',
-    detail: 'Records a private entity prepares or holds for or on behalf of an agency, or in cooperation with public officials, or contemplating the use of public funds, are public records (§ 50-18-70(b)(2); Cent. Atlanta Progress, Inc. v. Baker, 278 Ga. App. 733 (2006)).',
+    title: 'Contractor and developer records can be public too',
+    detail: 'Documents that a private company prepares or holds for a local agency, or while working with officials on a project involving public resources, can count as public records (§ 50-18-70(b)(2); Cent. Atlanta Progress, Inc. v. Baker, 278 Ga. App. 733 (2006)).',
   },
   {
-    title: 'An agenda on request',
-    detail: 'A meeting agenda must be made available on request under § 50-14-1(e)(1). That takes an e-mail, not a formal records request.',
+    title: 'You can ask for a meeting agenda',
+    detail: 'Under § 50-14-1(e)(1), agencies must share meeting agendas when asked. A quick email is enough.',
   },
   {
-    title: 'Help with a denial',
-    detail: 'The Attorney General runs an Open Government Mediation Program for records denials and closed meetings: (404) 656-7298. A filed complaint is itself an open record and may be shared with the agency it names.',
+    title: 'Where to get help if you are turned down',
+    detail: 'The Georgia Attorney General\'s office runs an Open Government Mediation Program for records denials and closed meetings at (404) 656-7298. Keep in mind that any complaint you file becomes a public record and may be shared with the local agency.',
   },
 ];
 
@@ -194,17 +194,17 @@ export const documents = [
   {
     href: '/research/georgia-sunshine-laws-6th-edition.pdf',
     label: 'Georgia\'s Sunshine Laws: A Citizen\'s Guide to Open Government',
-    detail: 'Sixth edition. The Attorney General\'s own handbook on the Open Records and Open Meetings Acts: what you may ask for, what may be withheld, and what to do when an agency says no.',
+    detail: 'Sixth edition. The Georgia Attorney General\'s handbook explaining what records and meetings are open, what agencies can withhold, and what to do if they refuse.',
   },
   {
     href: '/research/moratorium-resolution.pdf',
     label: 'The joint moratorium resolution (PDF, 4 pages)',
-    detail: 'The 18-month resolution both bodies are being asked to adopt, as drafted.',
+    detail: 'Draft text of the 18-month moratorium resolution we are asking both the city and county to pass.',
   },
   {
     href: '/doc/records/',
     label: 'How to obtain the records and reach the officials',
-    detail: 'The long version of this page: the statutes section by section, the fee caps, the exemptions that come up in development matters, a request letter you can copy, and what has and has not been verified.',
+    detail: 'Our full reference guide: statute citations, fee limits, common exemptions in development deals, a sample request letter you can copy, and what we have verified so far.',
     internal: true,
   },
 ];
@@ -222,13 +222,13 @@ function organizerBlock() {
   const {group, email, blurb, people, privacy} = organizers;
   const names = people.map((person) => `${escapeHtml(person.name)} <small>${escapeHtml(person.role)}</small>`).join('');
   return `<section class="contact-organizers">
-    <p class="eyebrow"><span></span> WHO KEEPS THIS DESK</p>
+    <p class="eyebrow"><span></span> WHO WE ARE</p>
     <h2>${escapeHtml(group)}</h2>
     <p class="contact-blurb">${escapeHtml(blurb)}</p>
     <div class="organizer-names">${names}</div>
     ${email
       ? `<p class="organizer-mail"><b>${mailto(email)}</b></p>`
-      : `<p class="organizer-mail pending"><b>A group address is being set up.</b><span>Until it is published here, the fastest route is to catch either of us at a public meeting.</span></p>`}
+      : `<p class="organizer-mail pending"><b>We are setting up a group email address.</b><span>Until it is posted here, the easiest way to reach us is at a public meeting.</span></p>`}
     <p class="contact-fineprint">${escapeHtml(privacy)}</p>
   </section>`;
 }
@@ -246,8 +246,8 @@ function bodyCard(body) {
       <p class="body-jurisdiction">${escapeHtml(body.jurisdiction)}</p>
     </header>
     <table class="roster">
-      <caption class="visually-hidden">${escapeHtml(body.name)} - members and e-mail addresses</caption>
-      <thead><tr><th scope="col">Seat</th><th scope="col">Member</th><th scope="col">E-mail</th></tr></thead>
+      <caption class="visually-hidden">${escapeHtml(body.name)} - members and email addresses</caption>
+      <thead><tr><th scope="col">Seat</th><th scope="col">Member</th><th scope="col">Email</th></tr></thead>
       <tbody>${rows}</tbody>
     </table>
     <details class="drill">
@@ -276,8 +276,8 @@ function approachBlock() {
       ${step.fineprint ? `<p class="contact-fineprint">${escapeHtml(step.fineprint)}</p>` : ''}
     </details>`).join('');
   return `<section class="contact-approach">
-    <p class="eyebrow"><span></span> HOW TO APPROACH THEM</p>
-    <h2>Three ways in, cheapest first.</h2>
+    <p class="eyebrow"><span></span> GETTING INVOLVED</p>
+    <h2>Ways to weigh in</h2>
     <div class="approach-grid">${cards}</div>
   </section>`;
 }
@@ -293,9 +293,9 @@ function publicCommentBlock() {
 
 function rightsBlock() {
   return `<section class="contact-rights">
-    <p class="eyebrow"><span></span> WHAT THE LAW GIVES YOU</p>
-    <h2>You are entitled to the paperwork.</h2>
-    <p class="lede">Georgia's Sunshine Laws are not a courtesy the county and the city extend. They are a standing obligation, with deadlines and penalties, and they apply to this project.</p>
+    <p class="eyebrow"><span></span> YOUR RIGHTS UNDER GEORGIA LAW</p>
+    <h2>What the Open Records and Open Meetings laws cover</h2>
+    <p class="lede">Georgia's Sunshine Laws require the city and county to keep meetings open and hand over public records on strict deadlines.</p>
     <div class="rights-grid">${rights.map((right) => `<details class="drill">
         <summary><b>${escapeHtml(right.title)}</b></summary>
         <p>${escapeHtml(right.detail)}</p>
@@ -305,7 +305,7 @@ function rightsBlock() {
 
 function documentsBlock() {
   return `<section class="contact-documents">
-    <p class="eyebrow"><span></span> READ IT YOURSELF</p>
+    <p class="eyebrow"><span></span> DOCUMENTS &amp; GUIDES</p>
     <ul>${documents.map((doc) => `<li>
         <a href="${escapeHtml(doc.href)}"${doc.internal ? '' : ' target="_blank" rel="noreferrer"'}>${escapeHtml(doc.label)}${doc.internal ? ' →' : ' ↗'}</a>
         <span>${escapeHtml(doc.detail)}</span>
@@ -318,14 +318,14 @@ function documentsBlock() {
 export function contactSections() {
   return `<header class="contact-head">
       <p class="eyebrow"><span></span> CONTACT</p>
-      <h1>Who to reach, <em>and how.</em></h1>
-      <p class="lede">Find your commissioner or council member, their published contact information, meeting rules and instructions for requesting public records.</p>
+      <h1>How to reach your officials</h1>
+      <p class="lede">Look up your county commissioner or city council member, check meeting rules, and see how to request public records.</p>
     </header>
     ${organizerBlock()}
     <section class="contact-bodies">
-      <p class="eyebrow"><span></span> YOUR ELECTED OFFICIALS</p>
-      <h2>Two bodies decide this.</h2>
-      <p class="lede">Write to the one that governs where you live, and to both if you want the moratorium adopted on both sides of the city line.</p>
+      <p class="eyebrow"><span></span> ELECTED OFFICIALS</p>
+      <h2>Sumter County and the City of Americus</h2>
+      <p class="lede">Write to the board that represents your address, or both if you want the moratorium passed across the county and inside city limits.</p>
       <div class="bodies-grid">${bodies.map((body) => bodyCard(body)).join('')}</div>
     </section>
     ${approachBlock()}

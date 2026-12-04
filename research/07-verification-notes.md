@@ -1,16 +1,16 @@
 # What still needs to be verified?
 
-## Limits of the evidence
+## What the public record covers so far
 
-This report draws from the public sources located so far. The complete project application, engineering package, utility commitments and draft approval conditions have not been found. The available evidence identifies risks and possible scale but cannot predict the final facility's impacts.
+These pages pull from public documents located up to now. Because the full project application, engineering drawings, utility service commitments, and final approval conditions have not been released, the numbers here show rough scale and potential risks rather than exact forecasts for the finished plant.
 
-Commissioners should obtain those answers before granting rights or approvals.
+Local officials should get those documents on the record before granting permits or zoning changes.
 
-## Where the meetings are tracked
+## Tracking public meetings
 
-The county and city meetings of July 2026 have taken place, as has the community meeting of August 4, whose [recording and summary](/meetings/2026-08-04-data-centers-are-coming/) are on this site, to be read as what speakers said, not as verified fact.
+The July 2026 county and city meetings have already taken place, along with the August 4 community meeting (you can watch the [recording and read our summary](/meetings/2026-08-04-data-centers-are-coming/), keeping in mind that the summary reflects what speakers said rather than verified numbers).
 
-Dates from here forward are on this desk's [public meeting calendar](/meetings/), each one read off the body's own posted calendar by hand and linked back to it. Agendas are published closer to the date, so residents should still check the [county calendar](https://www.sumtercountyga.us/calendar.aspx) and the posted agenda before travelling. County meetings are open to the public.
+Upcoming dates are posted on our [public meeting calendar](/meetings/), copied directly from each board's website with links back to the source. Because agendas are often posted just a few days ahead, check the [county calendar](https://www.sumtercountyga.us/calendar.aspx) and posted agendas before traveling to a meeting. All county meetings are open to the public.
 
 ## Local project facts still needing documents
 
@@ -66,15 +66,15 @@ The number, model, fuel, capacity, emission controls, and permitted hours of the
 
 These scenarios illustrate scale. None is a Sumter County forecast without the facility's design and operating plan.
 
-## How to use this note at the meeting
+## How to use this list at a meeting
 
-For each unanswered question, ask:
+For any missing item above, residents can ask:
 
-1. Who has the missing document?
-2. When will it be public?
-3. Will commissioners delay action until residents can review it?
-4. Which approval condition will make the answer enforceable?
+1. Which office holds the missing document?
+2. When will it be released to the public?
+3. Will the board wait to vote until residents have had time to read it?
+4. What specific rule in the ordinance or permit makes the company's promise enforceable?
 
-Each record listed above sits with an identifiable custodian and can be requested in writing under the Georgia Open Records Act, which sets a three-business-day response deadline. See [how to obtain the records and reach the officials](11-open-government.md), and the [contact page](/contact/) for the same roster with each official's published e-mail address.
+Every record listed above is held by a public office and can be requested in writing under Georgia's Open Records Act, which gives agencies three business days to respond. See our [records and officials guide](11-open-government.md) or the [contact page](/contact/) for where to send requests.
 
-The public record is not complete enough to predict the project's effects. Approval should wait for the evidence needed to assess them.
+Until those missing documents are public, there is not enough information to predict how this project will affect local water, power, noise, or air quality. Final approval should wait until the facts are on the table.

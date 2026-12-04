@@ -1,10 +1,10 @@
 # How much of this land can be built on?
 
-## Short answer
+## Summary
 
-Most of the site is wetland. A February 2023 field delineation found **61.47 of the tract's 103.91 acres are wetland, 59.16%**, along with 1,862 feet of perennial stream. The consultant's conclusion was that these are jurisdictional wetlands, so filling or building on them requires a federal permit from the U.S. Army Corps of Engineers.
+Most of this tract is wetland. A February 2023 field delineation found **61.47 of the 103.91 acres are wetland (59.16%)**, along with 1,862 feet of perennial stream. The consultant concluded these are jurisdictional wetlands, meaning filling or building on them requires a federal permit from the U.S. Army Corps of Engineers.
 
-The [signed development agreement](09-development-agreement.md) commits Liberty to about 400,000 square feet of buildings in four phases, plus a substation, with construction starting no later than January 2027. No Corps permit application for this tract has been located.
+The [signed development agreement](09-development-agreement.md) commits Liberty to roughly 400,000 square feet of buildings across four phases plus a substation, with construction set to begin by January 2027. So far, we have found no Corps permit application for this property.
 
 ## The numbers
 
@@ -32,11 +32,11 @@ The available records leave two possibilities:
 
 Neither the agreement nor any public filing says which.
 
-## Two limits on the wetland figures
+## Two caveats on the wetland numbers
 
-The delineation is a **consultant's opinion**, not an approved jurisdictional determination. Only the Corps decides what is jurisdictional, and it does so on request. Terracon says so in its own letter.
+The 2023 report is a **consultant's field opinion**, rather than a formal Army Corps jurisdictional determination. Only the Corps decides officially which wetlands fall under federal jurisdiction, as Terracon notes in its letter.
 
-It is also **three years old**. Approved jurisdictional determinations expire after five years, and the legal definition of "waters of the United States" has been through federal litigation since 2023. A current determination could come out differently in either direction.
+The report is also **three years old**. Formal jurisdictional determinations last five years, and federal court rulings have shifted the legal definition of "waters of the United States" since 2023, so a fresh review today could expand or shrink the regulated area.
 
 ## What to ask
 

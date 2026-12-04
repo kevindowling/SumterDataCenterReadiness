@@ -1,12 +1,12 @@
 # What is proposed?
 
-## Short answer
+## Summary
 
-The project is planned as a **400 MW IT load** across four buildings, but not enough engineering information has been made public to calculate its environmental footprint.
+Planning documents describe a **400 MW IT load** across four buildings, though not enough engineering detail has been released to calculate its actual water, noise, air, or grid footprint.
 
-**What is documented:** the [signed development agreement](09-development-agreement.md) of July 1, 2026 identifies the developer as **Liberty GA USA LLC**, the site as about 102 acres on Swett Avenue (tax parcel 64-17), and the buildout as four phases running through December 2033, with a "Data Center Campus" defined as approximately 400,000 square feet or more of gross floor area.
+The [signed development agreement](09-development-agreement.md) from July 1, 2026 names **Liberty GA USA LLC** as the developer, puts the project on about 102 acres on Swett Avenue (tax parcel 64-17), and lays out four phases through December 2033, defining a "Data Center Campus" as roughly 400,000 square feet or more of floor area.
 
-**What that document does not contain:** a megawatt figure, water-demand figure, decibel limit, generator schedule or utility will-serve letter. A separate, unexecuted purchase agreement identifies Phase 1 as 100 MW, and the September 8 community presentation identifies the four-building plan as a 400 MW IT load.
+What the contract leaves out are any numbers for megawatts, water demand, decibel limits, generator schedules, or utility service commitments. An unsigned purchase agreement puts Phase 1 at 100 MW, and the September 8 community presentation describes the four-building campus as a 400 MW IT load.
 
 ## What the developer has drawn
 
@@ -37,29 +37,29 @@ The enforceable project description should include:
 | Generator inventory and operating hours | Distinguishes backup equipment from a power plant |
 | Utility will-serve letters | Shows whether water, sewer, power, and gas capacity exist |
 
-## Do not confuse these quantities
+## Terms that are easy to mix up
 
-- **Land size** describes where a project sits, not what it consumes.
-- **IT megawatts** power servers.
-- **Total facility megawatts** include cooling, pumps, lighting, and conversion losses.
-- **Installed generator megawatts** may exceed normal demand because of redundancy.
-- **Plant capacity** is not the same as a legal withdrawal limit or dependable supply.
+- **Acreage** tells you the size of the lot, while equipment choices decide how much water and power it uses.
+- **IT megawatts** cover only the electricity going to computer servers.
+- **Total facility megawatts** add cooling systems, pumps, lighting, and electrical conversion losses on top of IT load.
+- **Installed generator megawatts** can be higher than normal building demand because backup systems include spare units.
+- **Plant capacity** is a treatment rating, which differs from a legal groundwater withdrawal limit or dependable water supply.
 
-## Safe public statement
+## What we can say for sure right now
 
-> The available public information is insufficient to predict this project's water use, noise, emissions, or electricity demand. Those impacts depend on full-buildout load, cooling design, utility commitments, and generator operation, all of which should be disclosed before approval.
+> Public records released so far do not provide enough engineering detail to predict this project's water use, noise levels, air emissions, or total power demand. Those depend on full-buildout load, cooling design, utility commitments, and generator rules, all of which should be put on the record before approval.
 
-The published planning figure is 400 MW of IT load. The additional power required for cooling, pumps, lighting and conversion losses remains undocumented.
+The published planning figure is 400 MW of IT load, while the extra power needed for cooling, pumps, lighting, and conversion losses has yet to be disclosed.
 
-## Records to obtain first
+## Records to request first
 
-- Application, concept plan, staff report, and draft ordinance
-- Parcel and ownership records
-- Development and tax agreements. The [economic development agreement](09-development-agreement.md) is now in hand; the purchase and sale agreement it references, and any tax abatement or bond agreement, are not
+- Any zoning or permit application, concept plan, staff report, and draft ordinance
+- Parcel and ownership filings
+- Development and tax agreements (we have the [economic development agreement](09-development-agreement.md), though the signed purchase agreement and any tax abatement or bond deal are still missing)
 - Water, sewer, electric, and gas will-serve letters
 - Full-buildout power and water schedules
-- Cooling schematic and equipment list
-- Generator and fuel inventory
-- Environmental, stormwater, traffic, fire, and acoustic studies
+- Cooling system schematics and equipment lists
+- Generator and fuel inventories
+- Environmental, stormwater, traffic, fire, and noise studies
 
-Each of these sits with an identifiable custodian and can be requested in writing under the Georgia Open Records Act. See [how to obtain the records and reach the officials](11-open-government.md), and the [contact page](/contact/) for the same roster with each official's published e-mail address.
+Each of these records is held by a city, county, or authority office and can be requested in writing under Georgia's Open Records Act. See our [records and officials guide](11-open-government.md) or the [contact page](/contact/) for addresses and email contacts.
