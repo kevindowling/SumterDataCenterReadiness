@@ -111,7 +111,7 @@ export const COMMENT = {
 
 // Confirmed against each body's posted calendar on this date. Shown to the
 // reader so the claim "confirmed" carries its own expiry.
-export const CONFIRMED_ON = '2026-08-05';
+export const CONFIRMED_ON = '2026-12-04';
 
 // After this the calendar stops presenting itself as current. Set to the last
 // month actually checked; a reader in January should be told to look at the
@@ -151,6 +151,16 @@ const scheduled = (date) => ({
   time: '16:00',
   status: 'confirmed',
   sourceNote: 'Read off the Authority\'s "2026 Regular Meetings Schedule" as posted on the door of its building at 409 Elm Avenue: one sheet listing all twelve dates, every one of them in that building at 4:00 p.m.',
+});
+
+// A date the body has not yet posted on its own calendar but Select Sumter
+// lists on the community calendar it keeps. Second-hand, and the page says so:
+// the link goes to the Select Sumter calendar, not the body's. When the body
+// posts the date itself, swap the row back to official(...).
+const selectSumter = (date, body, kind, speak, time = '18:00') => ({
+  ...official(date, body, kind, speak, time),
+  source: BODIES.authority.calendar,
+  sourceNote: `Listed on the Select Sumter community calendar. The ${BODIES[body].name} has not posted this date on their calendar.`,
 });
 
 export const MEETING_ROWS = [
@@ -320,4 +330,8 @@ export const MEETING_ROWS = [
   scheduled('2026-12-14'),
   official('2026-12-15', 'commission', 'Regular meeting', 'unknown'),
   official('2026-12-17', 'council', 'Regular meeting', 'published'),
+  selectSumter('2027-01-12', 'commission', 'Work session', 'unknown'),
+  selectSumter('2027-01-19', 'commission', 'Regular meeting', 'unknown'),
+  selectSumter('2027-02-09', 'commission', 'Work session', 'unknown'),
+  selectSumter('2027-02-16', 'commission', 'Regular meeting', 'unknown'),
 ];

@@ -178,9 +178,29 @@ Roster source: [Mayor & City Council](https://www.americusga.gov/government/mayo
 
 The city publishes the following rules for its regular monthly meeting: a speaker may address the mayor and council on a matter of public concern for **no more than five minutes**; the total number of speakers is limited to **five**; sign up by calling City Clerk Sierra Harvey at (229) 924-4411 ext. 244 on the day of the meeting or in person at the Council Chambers beforehand; the **sign-up sheet opens 30 minutes** before the meeting; time may not be yielded to another speaker and the five minutes may not be exceeded. How the county handles public comment at its work session and regular meeting was not confirmed; ask the county at (229) 928-4500 before planning to speak. The [public meeting calendar](/meetings/) marks which upcoming meetings publish sign-up rules, and each meeting page repeats the rules and the sign-up number for that date.
 
-### Sumter County Development Authority
+### The development authorities
 
 Rees Park Economic Development Center, 409 Elm Avenue, Americus, GA 31709 · P.O. Box 925, Americus, GA 31709 · (229) 924-7007 · info@selectsumter.com · [selectsumter.com](https://www.selectsumter.com/)
+
+Two authorities work out of that office, and they are easy to confuse. Public listings often use one name for both. Name the specific board in any records request.
+
+| Authority | What the public record shows |
+|---|---|
+| Americus-Sumter County Payroll Development Authority | The party to the [Liberty development agreement](09-development-agreement.md). The county commission voted 3-1 on February 10, 2026 to convey parcel 64 17 to it. The commission's July 21, 2026 minutes, answering residents about the data center, say "the land they are referencing is owned by the Sumter County Payroll Development Authority." The commission's November 12, 2025 work-session minutes describe it as "a constitutional authority." The city's [board page](https://www.americusga.gov/business_detail_T24_R34.php) says it meets "as scheduled or as needed" and that it reviews "development opportunities and incentive proposals." Its 2026 dates are on the [meeting calendar](/meetings/). |
+| Sumter County Development Authority | Brought back into use by the county. On December 16, 2025 the commission approved "the amended and restated activating resolution of the Sumter County Development Authority." The [January 13, 2026 work-session agenda](https://www.sumtercountyga.us/Archive.aspx?ADID=1302) then authorized "an Intergovernmental Agreement among the County, the Sumer [sic] County Development Authority … and the Americus-Sumter County Payroll Development Authority relating to administrative functions of the Authority," along with a C-PACER program. In November 2025 the commission voted to create a separate authority for C-PACER, because the Payroll Development Authority "cannot implement the program." Whether that is this authority was not confirmed. |
+
+The county's FY2025 audit lists both as "related organizations." The county appoints their members, and its "accountability for these organizations does not extend beyond making the appointments" ([Note 12](https://app.fac.gov/dissemination/report/pdf/2025-06-GSAFAC-0000404346), PDF page 55). The [Select Sumter calendar](https://www.selectsumter.com/resources-incentives/calendar) lists "Sumter County Development Authority" meetings on November 9 and December 14, 2026, 4:00 to 6:00 p.m., on the second floor at 409 Elm Avenue. Both dates and the hour match the Payroll Development Authority's posted 2026 schedule. Which board meets on those afternoons was not confirmed.
+
+### Other authorities that could carry a deal
+
+Georgia development authorities can hold land, issue bonds, and grant incentives, so a project can move through more than one board. These four have the powers or the land for it. None posts agendas or minutes online.
+
+| Authority | Who appoints | What it can do | Meetings and records |
+|---|---|---|---|
+| Crisp-Sumter Joint Development Authority | Sumter County appoints members (FY2025 audit, Note 12) | Not confirmed | No web page or schedule found. Ask the county clerk at (229) 928-4500. |
+| Schley-Sumter-Macon-Webster-Taylor Joint Development Authority | Two members from each county; the commission appointed Rusty Warner on December 9, 2025 | Businesses creating jobs in the participating counties "are eligible to receive an additional $500 job tax credit," and the authority ran a revolving loan fund backed by the U.S. Department of Agriculture ([Americus Times-Recorder, April 2017](https://americustimesrecorder.com/?p=24805)) | Quarterly meetings, per the same article. No web page found. The FY2025 audit leaves "Taylor" out of the name. |
+| Americus Urban Redevelopment Authority | Mayor and City Council | Set up by ordinance "to address areas identified as appropriate for redevelopment within the City of Americus" | "Meets as scheduled or as needed," Municipal Building, 101 W. Lamar Street ([city page](https://www.americusga.gov/business_detail_T24_R47.php)) |
+| Americus-Sumter County Land Bank Authority | Three by the city, three by the county, one jointly ([enabling act, HB 602 of 2013](https://www.sumtercountyga.us/DocumentCenter/View/921)) | "May acquire property through tax foreclosure, donation, or intergovernmental transfer." The commission approved deeding it the Green Store Road property on May 19, 2026 | Second Wednesday monthly at 1:00 p.m., Municipal Building, 101 W. Lamar Street ([city page](https://www.americusga.gov/business_detail_T24_R48.php)) |
 
 ### State agencies and offices
 
@@ -201,6 +221,35 @@ Rees Park Economic Development Center, 409 Elm Avenue, Americus, GA 31709 · P.O
 - A meeting agenda must be made available on request under § 50-14-1(e)(1); that request does not require an Open Records Act letter.
 - Minutes must identify who made and seconded each motion and how each member voted (§ 50-14-1(e)(2)), which establishes an individual voting record for correspondence purposes.
 
+## Following what happens next
+
+| Tool | What it does | Limits found on December 4, 2026 |
+|---|---|---|
+| [County Notify Me](https://www.sumtercountyga.us/list.aspx) | Email or text alerts. The commission's lists are "Regular Meeting" and "Work Session" under Agenda Center; under News Flash, "Public Hearings" and "Board Appointments and Vacancies" | No list for minutes |
+| [County Agenda Center](https://www.sumtercountyga.us/AgendaCenter) | Commission agendas and minutes for 2026 | The newest posting was the September 15, 2026 regular meeting |
+| [County Archive Center](https://www.sumtercountyga.us/Archive.aspx) | Commission agendas from 2021 and minutes back to 2005 | 2026 entries stop at May |
+| [City agenda portal](https://americuscityga.iqm2.com/Citizens/Default.aspx) | Council agendas, packets, minutes, ordinances, and resolutions back to 2012, with a search page | Agendas are often posted only days before a meeting |
+| [City boards and commissions](https://www.americusga.gov/government/boards___commissions.php) | Each city board and authority, with members, term lengths, and meeting rules | Most pages say "meets as scheduled or as needed" and post no minutes |
+| [Georgia Public Notice](https://www.georgiapublicnotice.com/) | Georgia Press Association's search of legal notices printed in Georgia newspapers. Filter by Sumter County and search for an authority's full name to find hearings, bond notices, and called meetings | Only covers what was printed in a newspaper |
+| [Select Sumter calendar](https://www.selectsumter.com/resources-incentives/calendar) | Development Authority meeting dates, and the county and city meetings | No agendas; see [the development authorities](#the-development-authorities) for the naming problem |
+
+No commission agendas or minutes later than September 2026 were posted on either county page as of December 4, 2026. The Open Meetings Act requires minutes to be open for inspection once approved (§ 50-14-1(e)(2)), so missing months can be requested in writing.
+
+## Other local authorities
+
+As far as this desk knows, none of these is involved in the data center. They are listed for residents who want to follow them. Each was checked against its own pages on December 4, 2026.
+
+| Authority | Meets | Records posted |
+|---|---|---|
+| Housing Authority of Americus | The 4th Thursday of the month, except November and December; annual meeting the 4th Thursday in August ([meeting information](https://www.americuspha.org/meeting-information)) | The [agenda page](https://www.americuspha.org/meeting-agenda) posted an "Annual Meeting" for Thursday, November 19, 2026, at noon, 825 Mayo Street, which does not match the authority's own stated schedule. The newest meeting listed on the dates page is January 30, 2025, and only the June 2023 and February 2024 minutes are linked |
+| Americus Theatre and Cultural Authority | "3rd Tuesday of each month at 5pm at the Rylander Theatre" ([Rylander contact page](https://www.rylander.org/contact)) | The [city's page](https://www.americusga.gov/business_detail_T24_R36.php) posts 2026 minutes for January 5 and four third Thursdays: March 19, April 16, May 21, and June 18. The two pages also list different members |
+| Americus Downtown Development Authority | 2nd Tuesday at 11:00 a.m., City Hall, "subject to change." The separate Americus Main Street Board meets the 4th Wednesday at 9:00 a.m. ([Main Street boards](https://www.americusga.gov/government/departments/main_street/boards_and_committees.php)) | No agendas or minutes found |
+| Middle Flint Regional E-911 Authority | 4th Tuesday at 10:00 a.m., E-911 Center conference room, Ellaville ([authority page](https://ellavillega.com/mfre911/)) | Posts an [open records request form](https://ellavillega.com/mfre911/Open%20Records%20Request%20Form%20Blank%20Copy%20100319.pdf). The newest notice was a May 26, 2026 budget hearing. The county's audit calls it a joint venture |
+| Americus-Sumter County Airport Authority | "As scheduled or as needed" ([city page](https://www.americusga.gov/business_detail_T24_R32.php)) | One set of minutes, July 9, 2025 |
+| Americus-Sumter County Hospital Authority | "As scheduled or as needed" ([city page](https://www.americusga.gov/business_detail_T24_R33.php)) | None |
+| Solid Waste Management Authority of Sumter County | Governed by the Board of Commissioners. Per the county audit, its "sole purpose is to issue revenue bonds for the repair of the County's landfill" | No separate page; its business appears in commission records |
+| Southwest Georgia Railroad Excursion Authority | The state authority behind the [SAM Shortline](https://www.samshortline.com/), attached to the Department of Natural Resources. The city lists it as the "Excursion Train Authority" ([city page](https://www.americusga.gov/business_detail_T24_R39.php)) | None |
+
 ## Verification notes for this page
 
 | Item | Status |
@@ -214,3 +263,5 @@ Rees Park Economic Development Center, 409 Elm Avenue, Americus, GA 31709 · P.O
 | Legislative districts | The Georgia House and Senate districts covering Sumter County were not confirmed from an official source for 2026; use the General Assembly's Find My Legislator lookup. |
 | County request form | Revision date 11/06/2019; confirm it is current before relying on the stated procedure. |
 | Officials in office | Rosters retrieved from official county and city pages in July 2026; verify before a mailing. |
+| Authorities | Checked against each body's pages, county agendas and minutes, and the FY2025 audit on December 4, 2026. The Crisp-Sumter Joint Development Authority's existence rests on the audit alone. The railroad authority's statute (O.C.G.A. § 46-9-320 et seq.) was not read in full text. Which development authority meets on the dates Select Sumter lists was not confirmed. |
+| Researchers' reference sheet | A December 3, 2026 research memo also cited an Americus council-records index called "Muyni." It could not be identified. The closest match covers Americus, Kansas, and is not linked here. |
