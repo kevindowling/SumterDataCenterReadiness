@@ -30,7 +30,8 @@ import {authConfig} from '../client/auth-config.js';
 import {
   MEETINGS, longDate, meetingDescription, meetingPath, meetingSeoTitle,
 } from '../client/meetings.js';
-import {DECK} from '../client/deck-2026-09-08.js';
+import {DECK as DOGMA_DECK} from '../client/deck-2026-09-08.js';
+import {DECK as CRAYFISH_DECK} from '../client/deck-2026-09-08-muckalee-crayfish.js';
 
 const here = dirname(fileURLToPath(import.meta.url));   // website/build
 const website = join(here, '..');
@@ -239,6 +240,7 @@ written.push(await emit(join('petition', 'index.html'), withHead(shell, {
       </aside>
       <section class="petition-text">
         ${petition.body.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}
+        ${petition.revisionNote ? `<p><small>${escapeHtml(petition.revisionNote)} <a href="${docPath('petition')}">See the earlier wording</a></small></p>` : ''}
         <p><a href="${petition.document.href}">${escapeHtml(petition.document.label)}</a></p>
         <p><a href="${docPath('petition')}">How signatures are verified and counted</a></p>
       </section>
@@ -376,15 +378,21 @@ for (const meeting of MEETINGS) {
   })));
 }
 
-// The deck presented at the September 8 meeting, as its own indexable page.
-// Worth a URL of its own: the searches this answers, "Terracon Swett Avenue
-// REC", "Americus 55 dBA property line", land on a slide, not on a meeting.
-const deckUrl = `${SITE_ORIGIN}${meetingPath(DECK.meeting)}slides/`;
-written.push(await emit(join('meetings', DECK.meeting, 'slides', 'index.html'), withHead(shell, {
-  title: `${DECK.title} - slides from the ${longDate(DECK.date)}, ${DECK.date.slice(0, 4)} meeting - ${SITE_NAME}`,
-  description: `${DECK.subtitle}. ${DECK.speaker}'s ${DECK.slides.length} slides from the September 8, 2026 community meeting in Americus, with the text of every slide and the three clips that a PDF cannot play.`,
-  url: deckUrl,
-})));
+// The decks presented at the September 8 meeting, each its own indexable page.
+// Worth a URL of their own: the searches these answer, "Terracon Swett Avenue
+// REC", "Muckalee crayfish", land on a slide, not on a meeting.
+const decks = [
+  {deck: DOGMA_DECK, file: 'deck-2026-09-08.js',
+    description: `${DOGMA_DECK.subtitle}. ${DOGMA_DECK.speaker}'s ${DOGMA_DECK.slides.length} slides from the September 8, 2026 community meeting in Americus, with the text of every slide and the three clips that a PDF cannot play.`},
+  {deck: CRAYFISH_DECK, file: 'deck-2026-09-08-muckalee-crayfish.js', description: CRAYFISH_DECK.seoDescription},
+].map((entry) => ({...entry, path: `${meetingPath(entry.deck.meeting)}slides/${entry.deck.slug ? `${entry.deck.slug}/` : ''}`}));
+for (const {deck, description, path} of decks) {
+  written.push(await emit(join(path.slice(1), 'index.html'), withHead(shell, {
+    title: `${deck.title} - slides from the ${longDate(deck.date)}, ${deck.date.slice(0, 4)} meeting - ${SITE_NAME}`,
+    description,
+    url: `${SITE_ORIGIN}${path}`,
+  })));
+}
 
 // Home page: the shell itself, with the canonical tag the others carry.
 written.push(await emit('index.html', withHead(shell, {
@@ -426,7 +434,7 @@ const urls = [
     loc: `${SITE_ORIGIN}${meetingPath(meeting.id)}`,
     lastmod: lastModified('website/client/meetings-data.js'),
   })),
-  {loc: deckUrl, lastmod: lastModified('website/client/deck-2026-09-08.js')},
+  ...decks.map(({path, file}) => ({loc: `${SITE_ORIGIN}${path}`, lastmod: lastModified(`website/client/${file}`)})),
   ...documents.map((doc, index) => ({loc: docUrl(doc.id), lastmod: noteDates[index]})),
 ];
 written.push(await emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>

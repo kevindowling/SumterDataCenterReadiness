@@ -202,6 +202,11 @@ export const documents = [
     detail: 'Draft text of the 18-month moratorium resolution we are asking both the city and county to pass.',
   },
   {
+    href: '/research/county-draft-data-center-ordinance-2026-12-07.pdf',
+    label: 'The county\'s draft data center ordinance (PDF, 16 pages)',
+    detail: 'Dated December 7, 2026 and not adopted. Commissioners voted December 15 to keep reviewing it before sending it to zoning.',
+  },
+  {
     href: '/doc/records/',
     label: 'How to obtain the records and reach the officials',
     detail: 'Our full reference guide: statute citations, fee limits, common exemptions in development deals, a sample request letter you can copy, and what we have verified so far.',

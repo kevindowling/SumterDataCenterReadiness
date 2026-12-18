@@ -8,6 +8,7 @@
     "start": "node server/server.mjs",
     "check": "node build/check.mjs",
     "build": "node build/prerender.mjs ../_site",
+    "preview": "node build/preview.mjs",
     "test": "node --test"
   },
   "dependencies": {

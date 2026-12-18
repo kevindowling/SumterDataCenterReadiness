@@ -22,7 +22,8 @@ import {
   meetingWhen, monthLabel, nextSpeakable, pastMeetings, recapMeetings, startStamp,
   upcomingMeetings, videoHost, weekday,
 } from './meetings.js';
-import {DECK} from './deck-2026-09-08.js';
+import {DECK as DOGMA_DECK} from './deck-2026-09-08.js';
+import {DECK as CRAYFISH_DECK} from './deck-2026-09-08-muckalee-crayfish.js';
 import {authConfig} from './auth-config.js';
 
 
@@ -72,7 +73,7 @@ function pathFor(next) {
     : next.view === 'editorial' ? editorialPath(next.slug)
     : next.view === 'meetings' ? '/meetings/'
     : next.view === 'meeting' ? meetingPath(next.id)
-    : next.view === 'slides' ? `${meetingPath(next.id)}slides/`
+    : next.view === 'slides' ? deckPath(findDeck(next.id, next.deck))
     : next.view === 'board' ? (next.threadId ? `/board/${next.threadId}/` : '/board/')
     : '/';
 }
@@ -90,9 +91,10 @@ function routeFromPath(pathname) {
   const meeting = pathname.match(/^\/meetings\/([a-z0-9-]+)\/?$/);
   const editorial = pathname.match(/^\/editorials\/([a-z][a-z0-9-]*)\/?$/);
   // A deck hangs off the meeting it was presented at, so its URL does too.
-  // Only the one meeting has a deck; another id under /slides/ falls back to
-  // that meeting's page rather than 404ing on a plausible-looking URL.
-  const slides = pathname.match(/^\/meetings\/([a-z0-9-]+)\/slides\/?$/);
+  // A second deck from the same night adds its slug after /slides/. An address
+  // with no deck behind it falls back to that meeting's page rather than
+  // 404ing on a plausible-looking URL.
+  const slides = pathname.match(/^\/meetings\/([a-z0-9-]+)\/slides(?:\/([a-z0-9-]+))?\/?$/);
   return /^\/community\/?$/.test(pathname) ? {view: 'community'}
     : /^\/map\/?$/.test(pathname) ? {view: 'map'}
     : /^\/petition\/?$/.test(pathname) ? {view: 'petition'}
@@ -106,7 +108,7 @@ function routeFromPath(pathname) {
     : /^\/meetings\/?$/.test(pathname) ? {view: 'meetings'}
     // An unknown id falls back to the calendar rather than the home page: a
     // stale link to a meeting is best answered with the list of real ones.
-    : slides ? (slides[1] === DECK.meeting ? {view: 'slides', id: slides[1]}
+    : slides ? (findDeck(slides[1], slides[2]) ? {view: 'slides', id: slides[1], deck: slides[2]}
       : findMeeting(slides[1]) ? {view: 'meeting', id: slides[1]} : {view: 'meetings'})
     : meeting ? (findMeeting(meeting[1]) ? {view: 'meeting', id: meeting[1]} : {view: 'meetings'})
     : thread ? {view: 'board', threadId: thread[1]}
@@ -254,7 +256,6 @@ let videoPlaying = false;
 function recapBanner() {
   const [event] = recapMeetings();
   if (!event) return '';
-  const {deck} = event.recap;
   // Three blocks, not two, so the grid can put the player directly under the
   // headline when the columns collapse. Stacked the other way the reader meets
   // the speaker list and a slide download before the thing they came to watch.
@@ -267,7 +268,7 @@ function recapBanner() {
     <div class="recap-detail">
       ${event.program ? `<p class="event-topics-label">WHO SPOKE</p>
       <dl class="event-program">${event.program.map((slot) => `<dt>${escapeHtml(slot.name)}</dt><dd>${escapeHtml(slot.role)}</dd>`).join('')}</dl>` : ''}
-      ${deck ? deckLink(deck) : ''}
+      ${deckLinks(event.recap)}
     </div>
     <div class="recap-media">
       ${videoWell(event)}
@@ -329,9 +330,16 @@ const deckLink = (deck) => `<a class="recap-deck" href="${deck.href}"${deck.page
   <span>${escapeHtml(deck.speaker)} · ${escapeHtml(deck.meta)} ${deck.page ? '→' : '↓'}</span>
 </a>`;
 
-// --- The slide deck --------------------------------------------------------
+// A meeting's main deck, then any others presented the same night.
+const deckLinks = ({deck, moreDecks = []}) => [deck, ...moreDecks].filter(Boolean).map(deckLink).join('');
 
-// Seventy slides as a page. Every image is lazy and carries its own dimensions
+// --- The slide decks -------------------------------------------------------
+
+const DECKS = [DOGMA_DECK, CRAYFISH_DECK];
+const findDeck = (meeting, slug) => DECKS.find((deck) => deck.meeting === meeting && deck.slug === slug);
+const deckPath = (deck) => `${meetingPath(deck.meeting)}slides/${deck.slug ? `${deck.slug}/` : ''}`;
+
+// A deck as a page, up to seventy slides of it. Every image is lazy and carries its own dimensions
 // so the column does not jump as they arrive, and the clips are preload="none"
 // with a poster: fourteen megabytes of video must not be fetched by anyone who
 // only came to read the wetlands slides.
@@ -339,7 +347,7 @@ const deckLink = (deck) => `<a class="recap-deck" href="${deck.href}"${deck.page
 // The words sit beside the picture rather than inside it. That is the whole
 // point of the page: they are searchable, selectable, translatable, and a
 // screen reader can read them, none of which is true of the PDF.
-function deckSlide(slide, index) {
+function deckSlide(DECK, slide, index) {
   const number = index + 1;
   const file = `${DECK.assets}slide-${String(number).padStart(2, '0')}.jpg`;
   const clip = slide.clip;
@@ -352,7 +360,7 @@ function deckSlide(slide, index) {
     </figure>
     ${slide.lines.length ? `<div class="deck-text">
       ${slide.lines.map((line) => `<p>${escapeHtml(line)}</p>`).join('')}
-      ${slide.transcribed ? '<p class="deck-transcribed">The text on this slide was originally a pasted image, typed out here so it can be searched and read by screen readers.</p>' : ''}
+      ${slide.transcribed ? `<p class="deck-transcribed">${escapeHtml(slide.transcribed === true ? 'The text on this slide was originally a pasted image, typed out here so it can be searched and read by screen readers.' : slide.transcribed)}</p>` : ''}
     </div>` : ''}
     ${clip ? `<figure class="deck-clip">
       <video controls preload="none" playsinline width="720" height="1280"
@@ -364,10 +372,10 @@ function deckSlide(slide, index) {
   </li>`;
 }
 
-const deckSeoTitle = () =>
+const deckSeoTitle = (DECK) =>
   `${DECK.title} - slides from the ${longDate(DECK.date)}, ${DECK.date.slice(0, 4)} meeting - Sumter Field Desk`;
 
-function slidesPage() {
+function slidesPage(DECK) {
   const meeting = findMeeting(DECK.meeting);
   const clips = DECK.slides.filter((slide) => slide.clip).length;
   return `${topbar()}<main class="deck">
@@ -380,11 +388,11 @@ function slidesPage() {
       <a class="deck-pdf" href="${DECK.pdf.href}" target="_blank" rel="noreferrer">
         <small>THE WHOLE DECK AS ONE FILE</small>
         <b>Download the slides ↓</b>
-        <span>${escapeHtml(DECK.pdf.meta)}. The ${clips} clips do not play in a PDF; they are on this page.</span>
+        <span>${escapeHtml(DECK.pdf.meta)}.${clips ? ` The ${clips} clips do not play in a PDF; they are on this page.` : ''}</span>
       </a>
       <p class="deck-note">Shown as presented by the speaker. We have not independently verified the claims or numbers on these slides. ${escapeHtml(DECK.source)}</p>
     </header>
-    <ol class="deck-slides">${DECK.slides.map(deckSlide).join('')}</ol>
+    <ol class="deck-slides">${DECK.slides.map((slide, index) => deckSlide(DECK, slide, index)).join('')}</ol>
     <p class="deck-foot"><a href="${meetingPath(DECK.meeting)}">Back to the ${escapeHtml(longDate(DECK.date))} meeting, and the recording →</a></p>
   </main>`;
 }
@@ -515,7 +523,7 @@ function meetingPage(id) {
       <h2>Watch the meeting</h2>
       <div class="meeting-recap-grid">
         <div class="recap-media">${videoWell(meeting)}</div>
-        <div>${meeting.recap.deck ? deckLink(meeting.recap.deck) : ''}</div>
+        <div>${deckLinks(meeting.recap)}</div>
       </div>
       ${recapNotes(meeting.recap.notes)}
     </section>` : ''}
@@ -547,9 +555,14 @@ function home() {
           <div class="env-banner-title">Environmental Survey <em>↓</em></div>
           <p class="env-banner-sub">The full inspection of the tract, June 2022 - they discovered the site was once a dumping ground.</p>
         </a>
+        <a class="env-banner" href="/research/county-draft-data-center-ordinance-2026-12-07.pdf" target="_blank" rel="noreferrer">
+          <div class="env-banner-eyebrow"><i></i> DRAFT, NOT ADOPTED · 16 PAGES</div>
+          <div class="env-banner-title">County Draft Ordinance <em>↓</em></div>
+          <p class="env-banner-sub">Dated December 7, for unincorporated Sumter County. On December 15, commissioners voted to keep reviewing it before sending it to zoning.</p>
+        </a>
         <a class="env-banner" href="/research/ordinance-zoning-data-center-district-signed-2026-10-24.pdf" target="_blank" rel="noreferrer">
           <div class="env-banner-eyebrow"><i></i> SIGNED OCTOBER 24 · 7 PAGES</div>
-          <div class="env-banner-title">Zoning Ordinance <em>↓</em></div>
+          <div class="env-banner-title">City Zoning Ordinance <em>↓</em></div>
           <p class="env-banner-sub">The adopted D-C Data Center District: 55 dB at the property line, 250-foot buffers (500 feet beside homes and farms), and demolition within a year of shutdown.</p>
         </a>
         <a class="env-banner" href="/research/ordinance-chapter-14-data-centers-signed-2026-10-22.pdf" target="_blank" rel="noreferrer">
@@ -560,7 +573,7 @@ function home() {
         <a class="env-banner" href="/research/model-ordinance-v6-2026-09-16.pdf" target="_blank" rel="noreferrer">
           <div class="env-banner-eyebrow"><i></i> COMMUNITY PROPOSAL · 28 PAGES</div>
           <div class="env-banner-title">Model Ordinance <em>↓</em></div>
-          <p class="env-banner-sub">Model Technology and Data Center Ordinance, version 6, written for Americus, September 16, 2026. What the adopted ordinances still leave out: a numeric water-use limit, generator emission standards, and decommissioning security.</p>
+          <p class="env-banner-sub">Model Technology and Data Center Ordinance, version 6, written for Americus, September 16, 2026. What the adopted city ordinances still leave out: a numeric water-use limit, generator emission standards, and decommissioning security.</p>
         </a>
       </div>
     </section>
@@ -596,18 +609,16 @@ function mapSection() {
   return `<header class="map-head">
       <div>
         <p class="eyebrow"><span></span> SITE MAP · PARCEL 64-17</p>
-        <h1>Map of the proposed site and surrounding area</h1>
-        <p class="lede">301 Brady Road (125.1 acres, zoned Industrial). This map pulls parcel, district, and flood records from the City of Americus and Sumter County public GIS service. Use the layer menu in the top right to toggle views, and click any feature for details.</p>
+        <h1>Surrounding area of the proposed data center.</h1>
       </div>
       <form class="map-locate" data-locate>
-        <label for="map-address">FIND YOUR ADDRESS</label>
         <div><input id="map-address" name="address" placeholder="e.g. 307 E Lamar St" autocomplete="street-address" /><button type="submit">Locate</button></div>
-        <p class="map-locate-result" id="map-locate-result">Check how far your home is from the site and which distance ring it falls inside.</p>
+        <p class="map-locate-result" id="map-locate-result">Check how far your home is from the site.</p>
       </form>
     </header>
     <div class="map-frame"><div id="site-map"></div></div>
     <p class="map-status" id="map-status">LOADING COUNTY GIS LAYERS…</p>
-    <p class="map-note"><b>Arrows point downstream.</b> Stream flow directions come from USGS NHDPlus High Resolution (the county's creek layer does not include flow direction). Thicker lines mark larger streams, and arrows appear on order-2 and larger streams. Other layers come from Sumter County and City of Americus public ArcGIS services (parcels, districts, flood zones, hydrology, schools, and points of interest), Esri World Imagery, and OpenStreetMap. Population counts inside each distance ring are from the May 2025 county GIS residential analysis. Provided for public information only, not a legal survey.</p>`;
+    <p class="map-note">Stream flow directions come from USGS NHDPlus High Resolution. All other layers come from Sumter County and City of Americus public ArcGIS services, Esri World Imagery, and OpenStreetMap. Population counts inside each distance ring are from the May 2025 county GIS residential analysis. Provided for public information only, not a legal survey.</p>`;
 }
 
 function siteMap() {
@@ -1607,6 +1618,7 @@ function petitionPage() {
     ${petitionTally()}
     <section class="petition-text">
       ${PETITION.body.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('')}
+      ${PETITION.revisionNote ? `<p><small>${escapeHtml(PETITION.revisionNote)} <a href="${docPath('petition')}">See the earlier wording</a></small></p>` : ''}
       <p><a href="${PETITION.document.href}" target="_blank" rel="noreferrer">${escapeHtml(PETITION.document.label)} ↗</a></p>
     </section>
     ${petitionForm()}
@@ -1917,7 +1929,7 @@ function bindEditorials() {
 }
 
 const communityFeatures = [
-  {number: 'C2', title: 'Surveys', text: 'Structured community input on the draft ordinance and its conditions.'},
+  {number: 'C2', title: 'Surveys', text: 'Structured community input on the county draft ordinance and its conditions.'},
 ];
 
 function community() {
@@ -2058,7 +2070,7 @@ function updateHead() {
     : route.view === 'editorial' ? editorialTitle(route.slug)
     : route.view === 'meetings' ? 'Public meetings, Sumter Field Desk'
     : route.view === 'meeting' ? meetingSeoTitle(findMeeting(route.id))
-    : route.view === 'slides' ? deckSeoTitle()
+    : route.view === 'slides' ? deckSeoTitle(findDeck(route.id, route.deck))
     : HOME_TITLE;
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = new URL(pathFor(route), location.origin).href;
@@ -2087,7 +2099,7 @@ async function render() {
       : route.view === 'editorials' || route.view === 'editorial' ? editorialsPage()
       : route.view === 'meetings' ? meetingsPage()
       : route.view === 'meeting' ? meetingPage(route.id)
-      : route.view === 'slides' ? slidesPage()
+      : route.view === 'slides' ? slidesPage(findDeck(route.id, route.deck))
       : route.view === 'board' ? boardView()
       : home()) + surveyPanel();
   }

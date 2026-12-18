@@ -32,10 +32,14 @@ export const petitions = [
     body: [
       'We, the undersigned residents of Americus and Sumter County, ask the Sumter County Board of Commissioners and the Mayor and City Council of the City of Americus to each adopt the draft 18-month temporary moratorium on zoning, rezoning, development, permitting, and construction of data centers.',
       'Both governments have to pass the resolution separately: the county for unincorporated Sumter County, and the city for Americus. A data center built on either side of the city line would draw from the same water supply, roads, and power grid, so every signature will be delivered to both boards.',
-      'Right now, neither the State of Georgia, Sumter County, nor the City of Americus has zoning rules defining data centers or setting limits on how they operate. Without dedicated ordinances in place, any application that comes in has to be reviewed under general industrial rules written for other businesses.',
+      'When this petition began, neither government had rules written for data centers. The City of Americus has since signed two ordinances, in October 2026. Sumter County has only a draft, which commissioners voted on December 15, 2026 to keep reviewing before sending it to zoning. Until the county adopts an ordinance, it has no dedicated data center rules in place.',
       'The draft resolution pauses data center zoning, permitting, and construction for 18 months from adoption. That gives planning staff, the City Council, the Board of Commissioners, and outside experts time to study local impacts and draft proper ordinances.',
       'We ask our elected officials to finish that work before deciding on any project.',
     ],
+    // Shown under the body whenever its wording has changed since signing
+    // opened. The earlier wording is kept in research/13-petition-integrity.md.
+    revisionNote:
+      'The third paragraph was updated December 18, 2026 to reflect the city ordinances and the county draft. The request itself has not changed.',
     // Local shorthand for the "what am I signing?" line above the form.
     ask: 'Pause data center zoning and permitting in both the county and the city for 18 months until ordinances are in place.',
     // The draft resolution itself, served from /research/.

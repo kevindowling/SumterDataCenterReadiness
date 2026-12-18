@@ -308,6 +308,16 @@ export const MEETING_ROWS = [
         meta: '70 slides, with the three clips',
         page: true,
       },
+      // Other presentations from the same night, listed under the main deck.
+      moreDecks: [
+        {
+          href: '/meetings/2026-09-08-what-we-know-about-the-data-center/slides/muckalee-crayfish/',
+          title: 'Muckalee crayfish and other potential species affected by data center development',
+          speaker: 'Tom Lorenz, Ph.D.',
+          meta: '11 slides',
+          page: true,
+        },
+      ],
     },
   },
   official('2026-09-08', 'commission', 'Work session', 'unknown'),
@@ -328,7 +338,11 @@ export const MEETING_ROWS = [
   official('2026-12-08', 'commission', 'Work session', 'unknown'),
   official('2026-12-10', 'council', 'Agenda-setting meeting', 'unknown'),
   scheduled('2026-12-14'),
-  official('2026-12-15', 'commission', 'Regular meeting', 'unknown'),
+  official('2026-12-15', 'commission', 'Regular meeting', 'unknown', '18:00', {
+    // From a member of the group who was in the room. Replace with the approved
+    // minutes once the county posts them.
+    summary: 'Commissioners voted to spend more time reviewing the county\'s draft data center ordinance and proposing changes before sending it to zoning. This account comes from a member of our group who attended; we have not yet located posted minutes.',
+  }),
   official('2026-12-17', 'council', 'Regular meeting', 'published'),
   selectSumter('2027-01-12', 'commission', 'Work session', 'unknown'),
   selectSumter('2027-01-19', 'commission', 'Regular meeting', 'unknown'),

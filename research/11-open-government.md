@@ -106,7 +106,7 @@ Each item in [what still needs to be verified](07-verification-notes.md) corresp
 |---|---|---|
 | Application, site plan, parcel numbers, and legal applicant name | County or city planning/zoning; clerk | Applicant identity; site; requested approval |
 | Staff reports and correspondence on the application | Planning department; county administrator; city manager | Project definition and phasing |
-| Draft and adopted data-center ordinance text and redlines | City clerk | Siting, buffer, and sound provisions |
+| Draft and adopted data-center ordinance text and redlines | City clerk; county clerk for the [county draft](/research/county-draft-data-center-ordinance-2026-12-07.pdf) and commissioners' proposed changes | Siting, buffer, and sound provisions |
 | Planning & Zoning and Council agendas, packets, minutes, and executive-session affidavits | City clerk | Whether required notice, agenda, and closure procedures were followed |
 | Development agreement, memorandum of understanding, letter of intent, term sheet | Development Authority; county attorney; city attorney | Public costs and enforceability |
 | Tax abatement, bond, or PILOT documents and fiscal analyses | Development Authority; tax assessor; board of education | Net fiscal effect |
@@ -226,7 +226,7 @@ Georgia development authorities can hold land, issue bonds, and grant incentives
 | Tool | What it does | Limits found on December 4, 2026 |
 |---|---|---|
 | [County Notify Me](https://www.sumtercountyga.us/list.aspx) | Email or text alerts. The commission's lists are "Regular Meeting" and "Work Session" under Agenda Center; under News Flash, "Public Hearings" and "Board Appointments and Vacancies" | No list for minutes |
-| [County Agenda Center](https://www.sumtercountyga.us/AgendaCenter) | Commission agendas and minutes for 2026 | The newest posting was the September 15, 2026 regular meeting |
+| [County Agenda Center](https://www.sumtercountyga.us/AgendaCenter) | Commission agendas and minutes for 2026 | The newest posting was the September 15, 2026 regular meeting, still the case when rechecked December 18 |
 | [County Archive Center](https://www.sumtercountyga.us/Archive.aspx) | Commission agendas from 2021 and minutes back to 2005 | 2026 entries stop at May |
 | [City agenda portal](https://americuscityga.iqm2.com/Citizens/Default.aspx) | Council agendas, packets, minutes, ordinances, and resolutions back to 2012, with a search page | Agendas are often posted only days before a meeting |
 | [City boards and commissions](https://www.americusga.gov/government/boards___commissions.php) | Each city board and authority, with members, term lengths, and meeting rules | Most pages say "meets as scheduled or as needed" and post no minutes |

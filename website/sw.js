@@ -13,7 +13,7 @@
 // /meetings/ URL. Anyone who had ever opened the site saw it; a first-time
 // visitor saw the calendar. Reproduce by loading the old build, deploying the
 // new one to the same origin, and opening the new route.
-const VERSION = 'field-desk-v16';
+const VERSION = 'field-desk-v17';
 // Rooted, not './'-relative. This file has to stay at the site root to claim
 // scope '/', but the assets it caches now live under /client and /assets.
 const SHELL = [
@@ -38,6 +38,7 @@ const SHELL = [
   // images and clips are deliberately NOT precached; they are megabytes, and
   // the fetch handler picks them up for anyone who actually opens the deck.
   '/client/deck-2026-09-08.js',
+  '/client/deck-2026-09-08-muckalee-crayfish.js',
   // Both of these are imported but were missing here, which made the offline
   // promise false in the one case it matters: a reader who has visited exactly
   // once. app.js imports install.js at the top, so offline that import failed

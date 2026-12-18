@@ -8,9 +8,17 @@ Local officials should get those documents on the record before granting permits
 
 ## Tracking public meetings
 
-The July 2026 county and city meetings have already taken place, along with the August 4 community meeting (you can watch the [recording and read our summary](/meetings/2026-08-04-data-centers-are-coming/), keeping in mind that the summary reflects what speakers said rather than verified numbers).
+The July 2026 county and city meetings have already taken place, along with the August 4 and [September 8](/meetings/2026-09-08-what-we-know-about-the-data-center/) community meetings (you can watch the [August 4 recording and read our summary](/meetings/2026-08-04-data-centers-are-coming/), keeping in mind that the summary reflects what speakers said rather than verified numbers).
+
+On December 15, 2026 the county commission voted to spend more time on its draft data center ordinance before sending it to zoning. That account comes from a member of our group who attended. Still needed: the approved minutes, with the motion and the vote.
 
 Upcoming dates are posted on our [public meeting calendar](/meetings/), copied directly from each board's website with links back to the source. Because agendas are often posted just a few days ahead, check the [county calendar](https://www.sumtercountyga.us/calendar.aspx) and posted agendas before traveling to a meeting. All county meetings are open to the public.
+
+## The county's draft ordinance
+
+**Draft only.** The [county draft dated December 7, 2026](/research/county-draft-data-center-ordinance-2026-12-07.pdf) came from an open records request. It is not adopted: its effective date and signature lines are blank, and commissioners voted on December 15 to keep working on it. Still missing: the changes commissioners propose, the zoning hearing date, and the final text.
+
+It covers unincorporated Sumter County (§31.01.2).
 
 ## Local project facts still needing documents
 

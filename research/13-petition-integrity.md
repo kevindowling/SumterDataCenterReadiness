@@ -2,6 +2,12 @@
 
 The [petition on this site](/petition/) asks the city and county to adopt the draft [joint moratorium resolution](/research/moratorium-resolution.pdf): an 18-month pause on data center zoning, permitting, and construction while both governments write ordinances. Here is how we verify each signature, what gets published, what stays private, and what the process can and cannot prove.
 
+## Changes to the petition text
+
+The petition's background paragraph was updated on December 18, 2026. It had said that neither the state, the county, nor the city had zoning rules for data centers. That stopped being true when the city signed two ordinances in October 2026. What signers are asking for, the 18-month moratorium from both governments, did not change. Signatures collected before that date were given to the earlier wording, which was:
+
+> Right now, neither the State of Georgia, Sumter County, nor the City of Americus has zoning rules defining data centers or setting limits on how they operate. Without dedicated ordinances in place, any application that comes in has to be reviewed under general industrial rules written for other businesses.
+
 ## Counting rule
 
 **No online signature is counted until the signer opens a link sent to the email address provided.**

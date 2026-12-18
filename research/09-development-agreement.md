@@ -85,7 +85,7 @@ A commitment to a standard is not a number. None of the following appears anywhe
 - Water demand, whether average day, peak day, or annual, or a water balance
 - The specific cooling equipment. "Closed-loop" describes the circuit, not the water use; closed-circuit coolers can still be evaporative, so §11 does not by itself cap consumption
 - Generator count, size, fuel, emission controls, or an annual hour limit. "Emergency situations" is not defined, and testing hours are limited without a cap on testing days
-- A decibel figure. §9 points at the city ordinance rather than setting a number, so whatever the council adopts is the operative limit
+- A decibel figure. §9 points at the city ordinance rather than setting a number. The city has since adopted one: [55 decibels at the property line](/research/ordinance-zoning-data-center-district-signed-2026-10-24.pdf), though whether it applies to Liberty's plans is not yet known
 - Utility will-serve letters for water, sewer, or power, or who pays for transmission upgrades
 - The tenant or end user of the compute, and whether the "Innovation Center" has a budget, a staff, or a partner institution behind it
 
